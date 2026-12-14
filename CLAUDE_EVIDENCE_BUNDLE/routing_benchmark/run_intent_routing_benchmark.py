@@ -10,22 +10,24 @@ from __future__ import annotations
 
 import argparse
 import csv
+from importlib.metadata import version
 import json
 import platform
 import statistics
 import sys
+import time
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[3]
 BACKEND = ROOT / "Backend"
 if str(BACKEND) not in sys.path:
     sys.path.insert(0, str(BACKEND))
 
-from classifier import _MODEL_ID, classify_prompt  # noqa: E402
+from classifier import _MODEL_ID, classify_prompt, get_classifier  # noqa: E402
 from router import choose_route  # noqa: E402
 
 
@@ -144,6 +146,10 @@ def write_diagnosis(path: Path, cases: list[dict[str, str]], records: list[dict[
 
 
 def run(cases: list[dict[str, str]], use_routing_rules: bool = True) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    model_start = time.perf_counter()
+    get_classifier()
+    classify_prompt(cases[0]["prompt"], use_routing_rules=use_routing_rules)
+    model_load_and_warmup_ms = round((time.perf_counter() - model_start) * 1000, 2)
     records: list[dict[str, Any]] = []
     for index, case in enumerate(cases, start=1):
         print(f"[{index}/{len(cases)}] {case['id']} — {case['category']}", flush=True)
@@ -208,8 +214,12 @@ def run(cases: list[dict[str, str]], use_routing_rules: bool = True) -> tuple[li
             "classifier_model": _MODEL_ID,
             "python": sys.version.split()[0],
             "platform": platform.platform(),
+            "torch_version": version("torch"),
+            "transformers_version": version("transformers"),
             "benchmark_mode": "local decision-only",
+            "classification_latency_definition": "Per-prompt classification after model load and one warm-up; excludes model startup and warm-up.",
             "routing_rules_enabled": use_routing_rules,
+            "model_load_and_warmup_ms": model_load_and_warmup_ms,
         },
         "category_results": category_results,
         "overall": overall,

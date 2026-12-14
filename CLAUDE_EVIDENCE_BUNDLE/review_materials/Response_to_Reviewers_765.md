@@ -4,111 +4,91 @@
 **Title:** DAIOPH: A Distributed Adaptive Intelligence Operating Platform for Local-First, Hybrid AI Orchestration  
 **Authors:** Aftab Ahmad Sayed, Diya Kamadoli, Puneeth N. Thotad
 
-> This response refers to the revised manuscript by section and figure/table location. Add final page numbers after pagination.
-
 Dear Reviewers,
 
-We thank both reviewers for their careful reading and specific recommendations. We have revised the manuscript to make its motivation accessible to readers unfamiliar with DAIOPH, clarify that local-first execution means selectively assigning suitable subtasks to local components while allowing more demanding subtasks to use cloud resources when permitted, and align empirical claims with the records available for verification. We retain the manuscript title and keep the paper's scope focused on the orchestration prototype and the experiments actually conducted.
+Thank you for the careful assessment and specific recommendations. We revised the manuscript to make the local-first hybrid orchestration problem accessible at the outset, clarify that local-first execution assigns suitable subtasks locally while allowing more demanding subtasks to use cloud resources, and align the claims with the records available for this revision. We retained the required title and kept the abstract free of numerical results.
 
-Where the project snapshot contains no underlying records for an author-reported experiment, we state that limitation and avoid supplying details that cannot be checked. In particular, the repository contains no workflow-level trace for the reported induced-failure trial and no per-task outputs or ratings for the refinement comparison. The paper therefore does not infer per-failure causes, retries, recovery times, statistical significance, or inter-rater agreement for those experiments.
+The revised evaluation distinguishes a fresh decision-only routing rerun and a retained local-only latency run from aggregate author-reported results for which item-level records are unavailable. We removed the unsupported three-route latency figure and the relative percentage stated for the refinement comparison. We do not claim that local-first execution reduces latency, that the reported failure trial establishes general reliability, or that the prototype outperforms other orchestration systems.
 
 ## Reviewer 1
 
-### Comment 1: Routing benchmark construction and reproducibility
+### Routing benchmark construction and labeling
 
-The reviewer requested the routing-label definitions, benchmark construction, prompt set, annotation procedure, annotator count, and benchmark availability.
+**Comment:** Please provide the routing-label definitions, benchmark construction, annotation procedure, number of annotators, prompt set, and benchmark availability. A larger and more diverse benchmark with ambiguous and adversarial cases would strengthen the claim.
 
-**Response:** We clarify the benchmark's route labels and decision criteria in Section III.B and describe the evaluation protocol in Section VI.B. The repository contains the 60-prompt holdout set and per-prompt results in `Research/edge_ai/evaluation/datasets/intent_routing_holdout_60.jsonl` and `Research/edge_ai/evaluation/results/holdout/routing_results.csv`. The recorded run used `typeform/distilbert-base-uncased-mnli` in local decision-only mode. Its summary reports 59 correct routes out of 60 (98.33%), with category results of 20/20, 20/20, and 19/20. The manuscript identifies one author as the annotator; no second annotator or inter-annotator agreement statistic is available. We scope the result to this fixed benchmark and do not treat route accuracy as evidence of response quality or general task success.
+**Response:** We now report the retained label distribution and distinguish the decision-only route-agreement task from answer quality or task success. The 60-prompt set contains 20 prompts labeled ODA, 10 labeled Hybrid, and 30 labeled Cloud LLM. The reviewer report identifies one domain expert as the annotator. No written annotation manual or independent annotation record is present in the project snapshot, so we state that detailed label criteria and inter-annotator agreement cannot be reconstructed. The prompt set, benchmark runner, and per-prompt decisions are included in the supplementary benchmark archive. The fixed set is not an adversarial benchmark, and we identify a larger, independently labeled evaluation with ambiguous and adversarial prompts as future work.
 
-### Comment 2: Benchmark diversity and ambiguous or adversarial cases
+A fresh run on the same set matched 59 of 60 labels. We describe this as routing accuracy on this fixed set, not as evidence of broad routing robustness.
 
-The reviewer asked whether the benchmark covers diverse, ambiguous, and adversarial inputs.
+### Latency statistics and configuration
 
-**Response:** We state the prompt set's limited scope and avoid claiming broad robustness from it. Although the set includes critical, urgent, and uncertain examples, it is not a separately constructed adversarial evaluation. We identify a larger independently labeled benchmark with ambiguous and adversarial cases as future work (Section VI.F and Section VIII).
+**Comment:** Please report variability, percentiles, confidence intervals, prompt/output lengths, and exact configurations for the local, cloud, and hybrid comparison.
 
-### Comment 3: Latency variability, lengths, and model configurations
+**Response:** We could not locate matching per-run records or a run manifest for the earlier three-route comparison. We removed its chart and quantitative means from the revised results rather than presenting unverified numbers as reproducible measurements. The manuscript now reports the separate local-only run for which raw records exist: 30 prompts, five measured iterations per prompt, 150 successful executions, and the Qwen2-0.5B-Instruct-GGUF q4_k_m configuration with two threads, batch size 256, context length 2048, and zero GPU layers. The archived summary records mean, median, standard deviation, and p95 latency. The raw file does not contain prompt/output token counts, and the run manifest does not preserve CPU model or memory; no confidence interval is reported.
 
-The reviewer requested standard deviations, medians, percentiles, confidence intervals, prompt/output lengths, and exact model configurations.
+The separate hybrid attempt recorded 300 failed executions with HTTP 429 quota errors from Google Gemini gemini-3.8-flash. It provides no hybrid latency estimate. The repository contains no successful cloud-only latency run that can be matched to the local run. We state these limits explicitly and do not combine the separate records into a three-route comparison.
 
-**Response:** The repository does not contain the matching per-run records or run manifest for the paper's reported three-route means (local 4.8 s, cloud 2.0 s, hybrid 2.4 s). Prompt/output lengths are also unavailable. We therefore identify those values as provisional author-reported measurements and do not invent variability estimates or confidence intervals. Separately, the repository contains a local-only run of 30 prompts with five measured iterations each (150 successful executions). Its summary records Qwen2-0.5B-Instruct-GGUF with q4_k_m quantization, two threads, batch size 256, context 2048, and zero GPU layers; the reported mean is 1562.226 ms, median 707.264 ms, standard deviation 1986.808 ms, and p95 6622.974 ms. Because this is a different prompt set and a local-only run, we do not use it to validate or compare against the earlier three-route means. A separate 300-execution hybrid run failed all 300 attempts with HTTP 429 quota errors for Google Gemini gemini-3.8-flash; it supplies no valid hybrid latency estimate and is not merged with the earlier Grok-based configuration.
+### Interpretation of local-first execution
 
-### Comment 4: Interpretation of the local-first latency claim
+**Comment:** The reported local latency exceeds the cloud and hybrid means, so the evidence does not establish a local latency advantage.
 
-The reviewer noted that the reported local latency exceeds the cloud and hybrid means.
+**Response:** We agree. The revised manuscript makes no claim that local-first execution reduced measured latency. It presents data control and offline availability as design motivations, not as measured results. The paper describes task-level allocation: suitable subtasks may remain local, while other subtasks may use cloud resources when policy and connectivity permit.
 
-**Response:** We agree and state directly that the reported three-route means show local execution was slower on the tested hardware. We do not claim a local-first latency advantage. We distinguish privacy, offline availability, and data control as design motivations from measured performance outcomes (Sections III.B, VI.C, VI.F, and VII).
+### Cloud-failure resilience trial
 
-### Comment 5: Analysis of terminal failures in the resilience trial
+**Comment:** Please analyze the six terminal failures and report causes, retries, recovery latency, task types, and preserved state.
 
-The reviewer requested causes, retry behavior, recovery latency, and workflow-level failure analysis for the six terminal failures.
+**Response:** The manuscript retains the 24-of-30 result only as an aggregate result reported in the earlier manuscript. The repository snapshot contains no workflow-level traces for that trial, so we cannot substantiate the six failure causes, retry counts, recovery times, timestamps, task types, or partial-state outcomes. We removed attribution of the completed workflows to a specific recovery mechanism and state that the aggregate result does not establish general reliability or scalability. Repeated instrumented failure trials are identified as future work.
 
-**Response:** The manuscript reports the original aggregate outcome of 24 completed workflows out of 30 and six terminal failures under one induced cloud-failure condition. The audited repository snapshot has no workflow-level logs or traces for this trial. We therefore cannot provide per-workflow causes, retry counts, recovery times, timestamps, task types, or partial-state outcomes. We limit the interpretation to the reported count from this single trial and do not present it as a general reliability or scalability estimate (Sections VI.D, VI.F, and VIII).
+### Refinement evaluation
 
-### Comment 6: Refinement evaluation methodology
+**Comment:** Please specify the rubric, evaluator count and independence, blinding, agreement, and significance analysis for the 4.1 versus 3.4 scores.
 
-The reviewer requested the rating rubric, evaluator count, blinding, agreement, and significance analysis for the reported 4.1 versus 3.4 scores.
+**Response:** The earlier manuscript reports a 30-task comparison rated by one author on a 1–5 scale. The project snapshot has no task outputs or individual ratings, and the earlier report identifies no written rubric, blinding, second rater, agreement statistic, or significance test. We retain the means only as preliminary author-reported values, remove the relative-percentage wording and unsupported compute-time estimate, and do not claim a validated improvement in output quality. A predefined rubric, blinded independent raters, and retained task-level records are specified as future evaluation requirements.
 
-**Response:** The manuscript describes the comparison as a preliminary author-reported result from 30 tasks, with one author rating outputs on a 1–5 scale without a written rubric or blinding. The repository snapshot contains no per-task outputs or ratings from which to independently reproduce the scores; there was no second rater, agreement statistic, or significance test. We therefore do not characterize the difference as a validated quality gain and identify a blinded, multi-rater study with a written rubric as future work (Sections VI.E and VIII).
+### Baselines and ablations
 
-### Comment 7: Baselines and ablations
+**Comment:** Please compare against relevant routing/orchestration baselines and isolate component contributions through ablations.
 
-The reviewer recommended comparisons with relevant orchestration/routing baselines and ablations of major components.
+**Response:** No matched baseline or component ablation is available in the project evidence. The revised manuscript says so directly and makes no comparative-superiority claim. Matched local/cloud orchestration baselines and component ablations are future work.
 
-**Response:** No matched end-to-end RouteLLM or orchestration-baseline evaluation, and no component ablation isolating DAG execution, fallback, or refinement, is present in the repository evidence audited for this revision. We state this limitation and remove comparative-advantage claims. The class-incremental experiment, its results table, and its figure have been removed from the main paper to keep the contribution focused on hybrid orchestration. Adaptive learning for changing intent distributions is mentioned only as a possible future direction (Section VIII). We do not present a class-incremental model as a routing baseline.
+### Claim scope, subsystem maturity, and presentation
 
-### Comment 8: Scope of claims and language quality
+**Comment:** Please moderate platform-level claims and separate capabilities demonstrated by the prototype from features at early integration stages.
 
-The reviewer requested moderated claims, a careful language revision, and clearer separation of implemented and planned capabilities.
-
-**Response:** We revise the abstract, introduction, evaluation, limitations, and conclusion so that system-wide claims are not inferred from the limited experiments. The paper identifies DAIOPH as a research prototype, distinguishes architecture from evaluated behavior, and states that privacy, offline operation, and data control are motivations rather than measured guarantees. We also revise prose for clarity and retain the IEEE conference structure.
+**Response:** We revised the architecture and implementation sections to describe repository components as design or prototype modules where their end-to-end behavior was not evaluated. We replaced the former maturity-status table with a table summarizing which experimental records are available and what each supports. The text no longer presents the prototype as production-ready or claims comprehensive privacy enforcement. We also revised the opening motivation and removed the unsupported latency chart. The manuscript retains the requested title and the abstract contains no numbers.
 
 ## Reviewer 2
 
-### Comment 1: Routing metric terminology and ground truth
+### Routing metric and ground-truth procedure
 
-The reviewer requested correct metric terminology and an explanation of how the benchmark's ground truth was produced.
+**Comment:** Use the correct metric terminology and explain how the routing ground truth was generated.
 
-**Response:** We use routing accuracy for the fraction of prompts whose predicted route matches the labeled route. The holdout artifact records 59 correct decisions out of 60 (98.33%). Section VI.B explains that one author assigned the expected route before router evaluation and that no second annotator or agreement statistic is available. We clarify the benchmark's limited scope and do not call this precision.
+**Response:** We use **routing accuracy**, defined as the fraction of prompts for which the predicted route matches the retained label. The fresh rerun matched 59 of 60 prompts. We report that one domain expert assigned the labels, identify the absence of a written annotation manual and independent review, and include the prompt set and per-prompt outcomes as supplementary benchmark files. We do not call the result precision.
 
-### Comment 2: Local-first latency interpretation
+### Local-first latency interpretation
 
-The reviewer asked that the local-first claim be reconciled with the reported latency ordering.
+**Comment:** Local execution was slower in the reported comparison; privacy, offline availability, and data control should not be confused with latency.
 
-**Response:** We state that local execution was slower than cloud and hybrid in the reported three-route means and remove any suggestion that avoiding network round trips produced a measured latency advantage. Local-first describes selective allocation of suitable work to on-device components; it is motivated by privacy, offline use, and data control, subject to the capabilities and policies of the system (Sections III.B, VI.C, and VII).
+**Response:** We agree and make no local-first latency-advantage claim. Because raw records for the earlier three-route means are unavailable, we removed that comparison from the quantitative results. We report only the separately retained local-only measurements and the unsuccessful hybrid attempt, with their scope and limitations.
 
-### Comment 3: Refinement evaluation criteria and raters
+### Refinement methodology
 
-The reviewer requested information about evaluation criteria, the number of evaluators, and the evaluation process.
+**Comment:** Please provide the criteria and evaluator process for the human quality scores.
 
-**Response:** We disclose the reported protocol: 30 tasks, one author-rater, a 1–5 scale, no written rubric, and no blinding. The project snapshot has no per-task ratings or independent rater records, so agreement and statistical significance cannot be calculated. We label the 4.1 versus 3.4 comparison preliminary and identify a multi-rater protocol as future work (Sections VI.E and VIII).
+**Response:** We state the reported single-author, 1–5 rating procedure and disclose the lack of a written rubric, blinding, second rater, agreement statistic, significance test, and task-level records. We treat the score difference as preliminary and author-reported, not as a validated quality improvement.
 
-### Comment 4: Resilience and scalability claims
+### Resilience and scalability
 
-The reviewer asked that resilience and scalability claims be limited to the experiments performed.
+**Comment:** Limit resilience and scalability claims to the current experiment.
 
-**Response:** We limit the 24/30 result to one reported induced cloud-failure trial. Because workflow-level traces are unavailable, we do not infer individual causes, retry behavior, or recovery time. We make no scalability guarantee and identify broader failure-mode testing as future work (Sections VI.D, VI.F, and VIII).
+**Response:** The revised manuscript identifies 24/30 as an aggregate result from one reported induced cloud-failure trial. Because per-workflow evidence is unavailable, it does not infer causes, retries, recovery times, or preserved state. We make no general reliability or scalability claim.
 
-### Comment 5: Alignment between evidence and conclusions
+### Evidence and conclusions
 
-The reviewer asked that conclusions be tied to the actual experimental evidence.
+**Comment:** Link the evidence presented in the paper to its conclusions.
 
-**Response:** We revise the conclusion to summarize the bounded evidence: a fixed decision-only routing benchmark, provisional three-route latency means, one reported induced-failure trial, and a preliminary single-rater refinement comparison. The conclusion ties these observations to the tested workflows and calls for matched route measurements, repeated failure trials, and independent quality assessment before broader claims.
-
-## Summary of revisions
-
-| Topic | Manuscript location |
-|---|---|
-| Problem-first motivation and explanation of local-first task allocation | Abstract; Sections I and III |
-| Routing labels, ground truth, classifier, and benchmark scope | Sections III.B and VI.B |
-| Provisional three-route latency and separate verified local-only run | Sections VI.A and VI.C |
-| Local execution slower in reported three-route means | Sections III.B, VI.C, VI.F, and VII |
-| Failure-trial record limitations and claim scope | Sections VI.D, VI.F, and VIII |
-| Refinement protocol and missing raw ratings | Sections VI.E and VIII |
-| Missing matched baselines and component ablations | Sections VI.F and VIII |
-| Class-incremental results table and figure removed; adaptive learning retained only as a future direction | Section VIII |
-| IEEE structure and revised reference list | Whole manuscript; final visual pagination remains to be checked |
+**Response:** The conclusion now distinguishes the fresh fixed-set routing result, the raw-backed local-only latency measurements, and the aggregate author-reported resilience and refinement results. It states that the available records do not establish a matched three-route latency comparison, general recovery performance, validated quality gains, comprehensive privacy enforcement, or superiority over alternatives.
 
 Respectfully,  
 The Authors
-
-

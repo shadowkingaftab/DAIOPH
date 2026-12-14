@@ -1,0 +1,50 @@
+{
+  "run_metadata": {
+    "run_at_utc": "2026-12-14T02:17:09.837149+00:00",
+    "classifier_model": "typeform/distilbert-base-uncased-mnli",
+    "python": "3.11.15",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "torch_version": "2.15.0",
+    "transformers_version": "5.27.1",
+    "benchmark_mode": "local decision-only",
+    "classification_latency_definition": "Per-prompt classification after model load and one warm-up; excludes model startup and warm-up.",
+    "routing_rules_enabled": true,
+    "model_load_and_warmup_ms": 580.27
+  },
+  "category_results": [
+    {
+      "category": "Simple local tasks",
+      "prompts": 20,
+      "route_correct": 20,
+      "routing_accuracy_percent": 100.0
+    },
+    {
+      "category": "Complex and multi-step tasks",
+      "prompts": 20,
+      "route_correct": 20,
+      "routing_accuracy_percent": 100.0
+    },
+    {
+      "category": "Critical, urgent, and uncertain tasks",
+      "prompts": 20,
+      "route_correct": 19,
+      "routing_accuracy_percent": 95.0
+    }
+  ],
+  "overall": {
+    "prompts": 60,
+    "route_correct": 59,
+    "routing_accuracy_percent": 98.33,
+    "intent_correct": 59,
+    "intent_accuracy_percent": 98.33,
+    "mean_classification_latency_ms": 132.71,
+    "p95_classification_latency_ms": 149.11,
+    "local_eligible_local_rate_percent": 100.0,
+    "risk_route_compliance_percent": 97.5,
+    "actual_route_distribution": {
+      "ODA": 21,
+      "Hybrid": 10,
+      "Cloud LLM": 29
+    }
+  }
+}
