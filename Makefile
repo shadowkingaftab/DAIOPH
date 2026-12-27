@@ -43,14 +43,14 @@ run-revolutionary: ## Framework 4: fully offline LLMCompiler + self-refine
 	streamlit run Backend/revolutionary_orchestrator/app.py
 
 # ── Quality gates (configured in pyproject.toml) ───────────────────────────
-test: ## Run the full pytest suite (Quality/tests/ per pyproject testpaths)
+test: ## Run the full pytest suite (tests/ per pyproject testpaths)
 	pytest
 
 test-unit: ## Run only the fast unit tests
-	pytest Quality/tests/unit -q
+	pytest tests/unit -q
 
 test-integration: ## Run integration tests
-	pytest Quality/tests/integration -q
+	pytest tests/integration -q
 
 lint: ## Ruff lint check (line length 100, py311)
 	ruff check .

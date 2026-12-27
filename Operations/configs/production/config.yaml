@@ -25,14 +25,14 @@ memory:
     ttl: 86400
   episodic:
     enabled: true
-    storage_path: /Research/data/episodic
+    storage_path: /data/research/episodic
   semantic:
     enabled: true
-    storage_path: /Research/data/semantic
+    storage_path: /data/research/semantic
 
 models:
   default_provider: local
-  cache_dir: /Research/data/models
+  cache_dir: /data/research/models
   auto_download: true
 
 security:

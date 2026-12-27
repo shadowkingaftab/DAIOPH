@@ -122,7 +122,7 @@ For Hybrid requests that ask to write content and translate it, ODA drafts the s
 - **Models & intelligence:** `Backend/models/`, `Backend/intelligence/`, `Backend/liquid_core/`
 - **Context & adaptation:** `Backend/memory/`, `Backend/knowledge/`, `Backend/learning/`, `Backend/federated/`
 - **Modalities & environment:** `Backend/multi_modal/`, `Backend/multimodal/`, `Backend/hardware/`, `Backend/os_layer/`, `Backend/network/`
-- **Trust & evaluation:** `Backend/security/`, `Backend/resilience/`, `Backend/observability/`, `Research/evaluation/`, `Research/benchmarks/`, `Quality/tests/`
+- **Trust & evaluation:** `Backend/security/`, `Backend/resilience/`, `Backend/observability/`, `experiments/benchmarks/`, `tests/`
 - **Interfaces & operations:** `Backend/APIs/`, `Frontend/apps/`, `Frontend/user_interface/`, `Operations/configs/`, `Operations/deployment/`
 
 </details>
@@ -133,4 +133,4 @@ Dependencies are listed in `requirements.txt` and `pyproject.toml`; `uv.lock` re
 
 ## Project links
 
-[Super README / complete project guide](Documentation/docs/PROJECT_GUIDE.md) · [Architecture](Documentation/ARCHITECTURE.md) · [Implementation report](Documentation/IMPLEMENTATION_REPORT.md) · [Changelog](Documentation/CHANGELOG.md) · [Contributing](Documentation/CONTRIBUTING.md) · [Security](Documentation/SECURITY.md) · [License](LICENSE)
+[Super README / complete project guide](docs/PROJECT_GUIDE.md) · [Architecture](docs/ARCHITECTURE.md) · [Implementation report](docs/IMPLEMENTATION_REPORT.md) · [Changelog](docs/CHANGELOG.md) · [Contributing](docs/CONTRIBUTING.md) · [Security](docs/SECURITY.md) · [License](LICENSE)

@@ -46,6 +46,6 @@ poisoning_detection:
   cosine_similarity_threshold: 0.5
 
 storage:
-  checkpoint_dir: /Research/data/Backend/federated/checkpoints
+  checkpoint_dir: /data/research/Backend/federated/checkpoints
   save_every_rounds: 10
   max_checkpoints: 5

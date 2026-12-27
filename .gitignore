@@ -1,14 +1,49 @@
+# Python / caches
 __pycache__/
-.env
-logs.csv
 *.pyc
-~/.cache/huggingface/
-node_modules/
-# GGUF model files—auto-downloaded on first run, too large for git
-Backend/models/
-*.gguf
-# Streamlit secrets (real values—keep only .example)
+*.pyo
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets: keep only .env.example tracked
+.env
 .streamlit/secrets.toml
+
+# Logs and build outputs
+*.log
+build/
+dist/
+.gradio/
+.streamlit/cache/
+node_modules/
+
+# Model weights (auto-downloaded or generated locally)
+Backend/models/
+models/.cache/
+*.gguf
+*.bin
+*.safetensors
+
+# Regenerated script output folders
+out_day*_smoke_report/
+out_smoke_final/
+out_smoke_test/
+out_smoke/
+out_train_eval_smoke/
+logs.csv
+
+# Office lock / temp files
+~$*
+
+# Hugging Face cache
+~/.cache/huggingface/
+
+# Existing exclusions
 # Temp patch scripts
 Research/training/_patch_dashboard.py
 lines_check.txt

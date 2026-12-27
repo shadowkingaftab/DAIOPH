@@ -43,7 +43,7 @@ spec:
               cpu: "1000m"
           volumeMounts:
             - name: memory-data
-              mountPath: /Research/data/memory
+              mountPath: /data/research/memory
   volumeClaimTemplates:
     - metadata:
         name: memory-data

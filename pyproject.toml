@@ -107,6 +107,6 @@ line-length = 100
 target-version = "py311"
 
 [tool.pytest.ini_options]
-testpaths = ["Quality/tests"]
+testpaths = ["tests"]
 pythonpath = ["Backend", "Research"]
 addopts = "-ra"
