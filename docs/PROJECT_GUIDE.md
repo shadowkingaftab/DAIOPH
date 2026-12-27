@@ -1454,11 +1454,11 @@ Research/federated_learning/experiments.md
 Research/federated_learning/README.md
 Research/liquid_intelligence/experiments.md
 Research/liquid_intelligence/README.md
-archive/research-scratchpad/_gen_batch7.py
-archive/research-scratchpad/lines_check.txt
-archive/research-scratchpad/scratch.py
-archive/research-scratchpad/scratch2.py
-archive/research-scratchpad/scratch_test.py
+other_files/research-scratchpad/_gen_batch7.py
+other_files/research-scratchpad/lines_check.txt
+other_files/research-scratchpad/scratch.py
+other_files/research-scratchpad/scratch2.py
+other_files/research-scratchpad/scratch_test.py
 Research/training/_patch_dashboard.py
 Research/training/domain_dataset.json
 Research/training/train_classifier.py

@@ -1,7 +1,7 @@
 # Cleanup Map
 
 Mapping from every file present at `pre-cleanup-backup` to its location on `cleanup/restructure`.
-All original files are accounted for (either in the new tree or in `archive/`).
+All original files are accounted for (either in the new tree or in `other_files/`).
 
 ## Counts by destination (top-level)
 
@@ -13,7 +13,7 @@ All original files are accounted for (either in the new tree or in `archive/`).
 | `experiments/` | 121 |
 | `Frontend/` | 69 |
 | `Operations/` | 68 |
-| `archive/` | 58 |
+| `other_files/` | 58 |
 | `tests/` | 34 |
 | `.github/` | 17 |
 | `data/` | 10 |
@@ -704,7 +704,7 @@ All original files are accounted for (either in the new tree or in `archive/`).
 | `Backend/utils/logger.py` | *(unchanged)* `Backend/utils/logger.py` |
 | `Backend/utils/pdf_parser.py` | *(unchanged)* `Backend/utils/pdf_parser.py` |
 | `Backend/web_api.py` | *(unchanged)* `Backend/web_api.py` |
-| `CLAUDE_EVIDENCE_BUNDLE.zip` | `archive/zips/CLAUDE_EVIDENCE_BUNDLE.zip` |
+| `CLAUDE_EVIDENCE_BUNDLE.zip` | `other_files/zips/CLAUDE_EVIDENCE_BUNDLE.zip` |
 | `CLAUDE_EVIDENCE_BUNDLE/README_FOR_CLAUDE.md` | `docs/paper/evidence/CLAUDE_EVIDENCE_BUNDLE/README_FOR_CLAUDE.md` |
 | `CLAUDE_EVIDENCE_BUNDLE/class_incremental_evidence/20261027-025335/RUN_REPORT.md` | `docs/paper/evidence/CLAUDE_EVIDENCE_BUNDLE/class_incremental_evidence/20261027-025335/RUN_REPORT.md` |
 | `CLAUDE_EVIDENCE_BUNDLE/class_incremental_evidence/20261027-025335/failures.csv` | `docs/paper/evidence/CLAUDE_EVIDENCE_BUNDLE/class_incremental_evidence/20261027-025335/failures.csv` |
@@ -763,7 +763,7 @@ All original files are accounted for (either in the new tree or in `archive/`).
 | `CLAUDE_EVIDENCE_BUNDLE/review_materials/DAIOPH_response_to_reviewers.pdf` | `docs/paper/evidence/CLAUDE_EVIDENCE_BUNDLE/review_materials/DAIOPH_response_to_reviewers.pdf` |
 | `CLAUDE_EVIDENCE_BUNDLE/review_materials/Response_to_Reviewers_765.md` | `docs/paper/evidence/CLAUDE_EVIDENCE_BUNDLE/review_materials/Response_to_Reviewers_765.md` |
 | `CLAUDE_EVIDENCE_BUNDLE/review_materials/Reviewer_Comments_Paper_765.txt` | `docs/paper/evidence/CLAUDE_EVIDENCE_BUNDLE/review_materials/Reviewer_Comments_Paper_765.txt` |
-| `CLAUDE_EVIDENCE_BUNDLE/routing_benchmark/DAIOPH_Routing_Benchmark_Supplement.zip` | `archive/zips/DAIOPH_Routing_Benchmark_Supplement.zip` |
+| `CLAUDE_EVIDENCE_BUNDLE/routing_benchmark/DAIOPH_Routing_Benchmark_Supplement.zip` | `other_files/zips/DAIOPH_Routing_Benchmark_Supplement.zip` |
 | `CLAUDE_EVIDENCE_BUNDLE/routing_benchmark/holdout/diagnosis_report.md` | `docs/paper/evidence/CLAUDE_EVIDENCE_BUNDLE/routing_benchmark/holdout/diagnosis_report.md` |
 | `CLAUDE_EVIDENCE_BUNDLE/routing_benchmark/holdout/route_confusion_matrix.csv` | `docs/paper/evidence/CLAUDE_EVIDENCE_BUNDLE/routing_benchmark/holdout/route_confusion_matrix.csv` |
 | `CLAUDE_EVIDENCE_BUNDLE/routing_benchmark/holdout/routing_results.csv` | `docs/paper/evidence/CLAUDE_EVIDENCE_BUNDLE/routing_benchmark/holdout/routing_results.csv` |
@@ -779,8 +779,8 @@ All original files are accounted for (either in the new tree or in `archive/`).
 | `CLAUDE_PAPER_REVISION_HANDOFF.md` | `docs/paper/evidence/CLAUDE_EVIDENCE_BUNDLE/paper/CLAUDE_PAPER_REVISION_HANDOFF.md` |
 | `DAIOPH_Codex_Audit_Summary_20261214.md` | `docs/audits/DAIOPH_Codex_Audit_Summary_20261214.md` |
 | `DAIOPH_Evaluation_Evidence_Inventory.md` | `docs/paper/DAIOPH_Evaluation_Evidence_Inventory.md` |
-| `DAIOPH_Final_Submission.docx` | `archive/paper-drafts/DAIOPH_Final_Submission.docx` |
-| `DAIOPH_Final_Submission_REVISED.docx` | `archive/paper-drafts/DAIOPH_Final_Submission_REVISED.docx` |
+| `DAIOPH_Final_Submission.docx` | `other_files/paper-drafts/DAIOPH_Final_Submission.docx` |
+| `DAIOPH_Final_Submission_REVISED.docx` | `other_files/paper-drafts/DAIOPH_Final_Submission_REVISED.docx` |
 | `DAIOPH_NQComp2027_Reply_to_Reviewers.docx` | `docs/paper/reviews/DAIOPH_NQComp2027_Reply_to_Reviewers.docx` |
 | `DAIOPH_NQComp2027_Reply_to_Reviewers_Final.docx` | `docs/paper/reviews/DAIOPH_NQComp2027_Reply_to_Reviewers_Final.docx` |
 | `DAIOPH_NQComp2027_Revised_Camera_Ready.docx` | `docs/paper/DAIOPH_NQComp2027_Revised_Camera_Ready.docx` |
@@ -834,7 +834,7 @@ All original files are accounted for (either in the new tree or in `archive/`).
 | `Documentation/docs/research/device_adaptation.md` | `docs/research/device_adaptation.md` |
 | `Documentation/docs/research/liquid_intelligence.md` | `docs/research/liquid_intelligence.md` |
 | `EXPERIMENT_AUDIT_FULL.md` | `docs/paper/EXPERIMENT_AUDIT_FULL.md` |
-| `FINAL_PAPER.docx` | `archive/paper-drafts/FINAL_PAPER.docx` |
+| `FINAL_PAPER.docx` | `other_files/paper-drafts/FINAL_PAPER.docx` |
 | `FINAL_PAPER_REVISION_PROMPT.md` | `docs/paper/evidence/CLAUDE_EVIDENCE_BUNDLE/paper/FINAL_PAPER_REVISION_PROMPT.md` |
 | `Frontend/app.py` | *(unchanged)* `Frontend/app.py` |
 | `Frontend/apps/cli/commands.py` | *(unchanged)* `Frontend/apps/cli/commands.py` |
@@ -907,19 +907,19 @@ All original files are accounted for (either in the new tree or in `archive/`).
 | `Frontend/user_interface/voice_control.py` | *(unchanged)* `Frontend/user_interface/voice_control.py` |
 | `IEEEMANIPALCONFPAPER_revised.docx` | `docs/paper/reference/IEEEMANIPALCONFPAPER_revised.docx` |
 | `LICENSE` | *(unchanged)* `LICENSE` |
-| `MANUSCRIPT_SUBMISSION_Final.docx` | `archive/paper-drafts/MANUSCRIPT_SUBMISSION_Final.docx` |
-| `MANUSCRIPT_SUBMISSION_Final_RESTORED.docx` | `archive/paper-drafts/MANUSCRIPT_SUBMISSION_Final_RESTORED.docx` |
-| `MANUSCRIPT_SUBMISSION_VERIFIED_FINAL.docx` | `archive/paper-drafts/MANUSCRIPT_SUBMISSION_VERIFIED_FINAL.docx` |
-| `MANUSCRIPT_SUBMISSION_revised_source.docx` | `archive/paper-drafts/MANUSCRIPT_SUBMISSION_revised_source.docx` |
+| `MANUSCRIPT_SUBMISSION_Final.docx` | `other_files/paper-drafts/MANUSCRIPT_SUBMISSION_Final.docx` |
+| `MANUSCRIPT_SUBMISSION_Final_RESTORED.docx` | `other_files/paper-drafts/MANUSCRIPT_SUBMISSION_Final_RESTORED.docx` |
+| `MANUSCRIPT_SUBMISSION_VERIFIED_FINAL.docx` | `other_files/paper-drafts/MANUSCRIPT_SUBMISSION_VERIFIED_FINAL.docx` |
+| `MANUSCRIPT_SUBMISSION_revised_source.docx` | `other_files/paper-drafts/MANUSCRIPT_SUBMISSION_revised_source.docx` |
 | `Makefile` | *(unchanged)* `Makefile` |
-| `NQCOMP2027_PROPOSED_FINAL_PAPER.docx` | `archive/paper-drafts/NQCOMP2027_PROPOSED_FINAL_PAPER.docx` |
+| `NQCOMP2027_PROPOSED_FINAL_PAPER.docx` | `other_files/paper-drafts/NQCOMP2027_PROPOSED_FINAL_PAPER.docx` |
 | `NQCOMP2027_PROPOSED_FINAL_PAPER.pdf` | `docs/paper/NQCOMP2027_PROPOSED_FINAL_PAPER.pdf` |
-| `NQCOMP2027_PROPOSED_MANUSCRIPT.docx` | `archive/paper-drafts/NQCOMP2027_PROPOSED_MANUSCRIPT.docx` |
-| `NQCOMP2027_PROPOSED_REPLY_TO_REVIEWERS.docx` | `archive/paper-drafts/NQCOMP2027_PROPOSED_REPLY_TO_REVIEWERS.docx` |
+| `NQCOMP2027_PROPOSED_MANUSCRIPT.docx` | `other_files/paper-drafts/NQCOMP2027_PROPOSED_MANUSCRIPT.docx` |
+| `NQCOMP2027_PROPOSED_REPLY_TO_REVIEWERS.docx` | `other_files/paper-drafts/NQCOMP2027_PROPOSED_REPLY_TO_REVIEWERS.docx` |
 | `NQCOMP_Reply_template_source.pdf` | `docs/paper/reviews/NQCOMP_Reply_template_source.pdf` |
-| `OIRONET_pitchdeck.pptx` | `archive/unclassified/OIRONET_pitchdeck.pptx` |
-| `OIRONET_pitchdeck_deliverable.pdf` | `archive/unclassified/OIRONET_pitchdeck_deliverable.pdf` |
-| `Operations/archive/requirements.txt.bak` | *(unchanged)* `Operations/archive/requirements.txt.bak` |
+| `OIRONET_pitchdeck.pptx` | `other_files/unclassified/OIRONET_pitchdeck.pptx` |
+| `OIRONET_pitchdeck_deliverable.pdf` | `other_files/unclassified/OIRONET_pitchdeck_deliverable.pdf` |
+| `Operations/other_files/requirements.txt.bak` | *(unchanged)* `Operations/other_files/requirements.txt.bak` |
 | `Operations/configs/__init__.py` | *(unchanged)* `Operations/configs/__init__.py` |
 | `Operations/configs/development/config.yaml` | *(unchanged)* `Operations/configs/development/config.yaml` |
 | `Operations/configs/development/models.yaml` | *(unchanged)* `Operations/configs/development/models.yaml` |
@@ -1292,11 +1292,11 @@ All original files are accounted for (either in the new tree or in `archive/`).
 | `Research/federated_learning/experiments.md` | `experiments/federated/notes/experiments.md` |
 | `Research/liquid_intelligence/README.md` | `experiments/liquid_intelligence/notes/README.md` |
 | `Research/liquid_intelligence/experiments.md` | `experiments/liquid_intelligence/notes/experiments.md` |
-| `Research/scratchpad/_gen_batch7.py` | `archive/research-scratchpad/_gen_batch7.py` |
-| `Research/scratchpad/lines_check.txt` | `archive/research-scratchpad/lines_check.txt` |
-| `Research/scratchpad/scratch.py` | `archive/research-scratchpad/scratch.py` |
-| `Research/scratchpad/scratch2.py` | `archive/research-scratchpad/scratch2.py` |
-| `Research/scratchpad/scratch_test.py` | `archive/research-scratchpad/scratch_test.py` |
+| `Research/scratchpad/_gen_batch7.py` | `other_files/research-scratchpad/_gen_batch7.py` |
+| `Research/scratchpad/lines_check.txt` | `other_files/research-scratchpad/lines_check.txt` |
+| `Research/scratchpad/scratch.py` | `other_files/research-scratchpad/scratch.py` |
+| `Research/scratchpad/scratch2.py` | `other_files/research-scratchpad/scratch2.py` |
+| `Research/scratchpad/scratch_test.py` | `other_files/research-scratchpad/scratch_test.py` |
 | `Research/test_liquid_engine.py` | `experiments/liquid_engine_placeholder.py` |
 | `Research/training/_patch_dashboard.py` | *(unchanged)* `Research/training/_patch_dashboard.py` |
 | `Research/training/domain_dataset.json` | *(unchanged)* `Research/training/domain_dataset.json` |
@@ -1308,37 +1308,37 @@ All original files are accounted for (either in the new tree or in `archive/`).
 | `_paper_fig5_check.png` | `docs/paper/figures/_paper_fig5_check.png` |
 | `build_reply.ps1` | `docs/paper/reviews/tools/build_reply.ps1` |
 | `build_reply_proposed.ps1` | `docs/paper/reviews/tools/build_reply_proposed.ps1` |
-| `cfctest2_out.txt` | `archive/smoke-reports/cfctest2_out.txt` |
-| `cfctest_final_out.txt` | `archive/smoke-reports/cfctest_final_out.txt` |
-| `cfctest_out.txt` | `archive/smoke-reports/cfctest_out.txt` |
-| `cfctest_trace.txt` | `archive/smoke-reports/cfctest_trace.txt` |
-| `cfg_collected.txt` | `archive/logs-and-dumps/cfg_collected.txt` |
-| `cline_collect_out.txt` | `archive/logs-and-dumps/cline_collect_out.txt` |
-| `cline_collected.txt` | `archive/logs-and-dumps/cline_collected.txt` |
-| `cline_collected2.txt` | `archive/logs-and-dumps/cline_collected2.txt` |
+| `cfctest2_out.txt` | `other_files/smoke-reports/cfctest2_out.txt` |
+| `cfctest_final_out.txt` | `other_files/smoke-reports/cfctest_final_out.txt` |
+| `cfctest_out.txt` | `other_files/smoke-reports/cfctest_out.txt` |
+| `cfctest_trace.txt` | `other_files/smoke-reports/cfctest_trace.txt` |
+| `cfg_collected.txt` | `other_files/logs-and-dumps/cfg_collected.txt` |
+| `cline_collect_out.txt` | `other_files/logs-and-dumps/cline_collect_out.txt` |
+| `cline_collected.txt` | `other_files/logs-and-dumps/cline_collected.txt` |
+| `cline_collected2.txt` | `other_files/logs-and-dumps/cline_collected2.txt` |
 | `docker-compose.yml` | *(unchanged)* `docker-compose.yml` |
-| `git_adaptation_head.txt` | `archive/logs-and-dumps/git_adaptation_head.txt` |
-| `git_engine_adapter_diff.txt` | `archive/logs-and-dumps/git_engine_adapter_diff.txt` |
-| `git_engine_diff.txt` | `archive/logs-and-dumps/git_engine_diff.txt` |
-| `git_engine_diff_full.txt` | `archive/logs-and-dumps/git_engine_diff_full.txt` |
-| `git_head_stat.txt` | `archive/logs-and-dumps/git_head_stat.txt` |
-| `git_liquid_init.txt` | `archive/logs-and-dumps/git_liquid_init.txt` |
-| `git_liquid_tree.txt` | `archive/logs-and-dumps/git_liquid_tree.txt` |
-| `git_ls_files.txt` | `archive/logs-and-dumps/git_ls_files.txt` |
-| `git_ls_tree.txt` | `archive/logs-and-dumps/git_ls_tree.txt` |
-| `git_status.txt` | `archive/logs-and-dumps/git_status.txt` |
-| `git_status2.txt` | `archive/logs-and-dumps/git_status2.txt` |
-| `git_status3.txt` | `archive/logs-and-dumps/git_status3.txt` |
-| `git_test_liquid_head.txt` | `archive/logs-and-dumps/git_test_liquid_head.txt` |
-| `git_tree2.txt` | `archive/logs-and-dumps/git_tree2.txt` |
-| `out_day3_smoke_report/derived.json` | `archive/smoke-reports/out_day3_smoke_report/derived.json` |
-| `out_day3_smoke_report/raw_rows.csv` | `archive/smoke-reports/out_day3_smoke_report/raw_rows.csv` |
-| `out_day3_smoke_report/summary.json` | `archive/smoke-reports/out_day3_smoke_report/summary.json` |
-| `out_day3_smoke_report/timing.csv` | `archive/smoke-reports/out_day3_smoke_report/timing.csv` |
-| `out_smoke_test/derived.json` | `archive/smoke-reports/out_smoke_test/derived.json` |
-| `out_smoke_test/raw_rows.csv` | `archive/smoke-reports/out_smoke_test/raw_rows.csv` |
-| `out_smoke_test/summary.json` | `archive/smoke-reports/out_smoke_test/summary.json` |
-| `out_smoke_test/timing.csv` | `archive/smoke-reports/out_smoke_test/timing.csv` |
+| `git_adaptation_head.txt` | `other_files/logs-and-dumps/git_adaptation_head.txt` |
+| `git_engine_adapter_diff.txt` | `other_files/logs-and-dumps/git_engine_adapter_diff.txt` |
+| `git_engine_diff.txt` | `other_files/logs-and-dumps/git_engine_diff.txt` |
+| `git_engine_diff_full.txt` | `other_files/logs-and-dumps/git_engine_diff_full.txt` |
+| `git_head_stat.txt` | `other_files/logs-and-dumps/git_head_stat.txt` |
+| `git_liquid_init.txt` | `other_files/logs-and-dumps/git_liquid_init.txt` |
+| `git_liquid_tree.txt` | `other_files/logs-and-dumps/git_liquid_tree.txt` |
+| `git_ls_files.txt` | `other_files/logs-and-dumps/git_ls_files.txt` |
+| `git_ls_tree.txt` | `other_files/logs-and-dumps/git_ls_tree.txt` |
+| `git_status.txt` | `other_files/logs-and-dumps/git_status.txt` |
+| `git_status2.txt` | `other_files/logs-and-dumps/git_status2.txt` |
+| `git_status3.txt` | `other_files/logs-and-dumps/git_status3.txt` |
+| `git_test_liquid_head.txt` | `other_files/logs-and-dumps/git_test_liquid_head.txt` |
+| `git_tree2.txt` | `other_files/logs-and-dumps/git_tree2.txt` |
+| `out_day3_smoke_report/derived.json` | `other_files/smoke-reports/out_day3_smoke_report/derived.json` |
+| `out_day3_smoke_report/raw_rows.csv` | `other_files/smoke-reports/out_day3_smoke_report/raw_rows.csv` |
+| `out_day3_smoke_report/summary.json` | `other_files/smoke-reports/out_day3_smoke_report/summary.json` |
+| `out_day3_smoke_report/timing.csv` | `other_files/smoke-reports/out_day3_smoke_report/timing.csv` |
+| `out_smoke_test/derived.json` | `other_files/smoke-reports/out_smoke_test/derived.json` |
+| `out_smoke_test/raw_rows.csv` | `other_files/smoke-reports/out_smoke_test/raw_rows.csv` |
+| `out_smoke_test/summary.json` | `other_files/smoke-reports/out_smoke_test/summary.json` |
+| `out_smoke_test/timing.csv` | `other_files/smoke-reports/out_smoke_test/timing.csv` |
 | `paper-final-1.png` | `docs/paper/figures/paper-final-1.png` |
 | `paper-final-2.png` | `docs/paper/figures/paper-final-2.png` |
 | `paper-final-3.png` | `docs/paper/figures/paper-final-3.png` |
@@ -1363,13 +1363,13 @@ All original files are accounted for (either in the new tree or in `archive/`).
 | `reply_proposed_build/word/document.xml` | `docs/paper/reviews/packages/reply_proposed_build/word/document.xml` |
 | `reply_proposed_build/word/styles.xml` | `docs/paper/reviews/packages/reply_proposed_build/word/styles.xml` |
 | `requirements.txt` | *(unchanged)* `requirements.txt` |
-| `smoke_day4_final_out.txt` | `archive/smoke-reports/smoke_day4_final_out.txt` |
-| `smoke_day4_out.txt` | `archive/smoke-reports/smoke_day4_out.txt` |
-| `test_liquid_final_out.txt` | `archive/smoke-reports/test_liquid_final_out.txt` |
-| `test_liquid_out.txt` | `archive/smoke-reports/test_liquid_out.txt` |
+| `smoke_day4_final_out.txt` | `other_files/smoke-reports/smoke_day4_final_out.txt` |
+| `smoke_day4_out.txt` | `other_files/smoke-reports/smoke_day4_out.txt` |
+| `test_liquid_final_out.txt` | `other_files/smoke-reports/test_liquid_final_out.txt` |
+| `test_liquid_out.txt` | `other_files/smoke-reports/test_liquid_out.txt` |
 | `uv.lock` | *(unchanged)* `uv.lock` |
-| `~$COMP2027_PROPOSED_FINAL_PAPER.docx` | `archive/temp-office-files/~$COMP2027_PROPOSED_FINAL_PAPER.docx` |
-| `~$EEMANIPALCONFPAPER_revised.docx` | `archive/temp-office-files/~$EEMANIPALCONFPAPER_revised.docx` |
-| `~$IOPH_Revised_Manuscript_765.docx` | `archive/temp-office-files/~$IOPH_Revised_Manuscript_765.docx` |
-| `~$NAL_PAPER.docx` | `archive/temp-office-files/~$NAL_PAPER.docx` |
-| `~$OIRONET_pitchdeck_deliverable.pptx` | `archive/temp-office-files/~$OIRONET_pitchdeck_deliverable.pptx` |
+| `~$COMP2027_PROPOSED_FINAL_PAPER.docx` | `other_files/temp-office-files/~$COMP2027_PROPOSED_FINAL_PAPER.docx` |
+| `~$EEMANIPALCONFPAPER_revised.docx` | `other_files/temp-office-files/~$EEMANIPALCONFPAPER_revised.docx` |
+| `~$IOPH_Revised_Manuscript_765.docx` | `other_files/temp-office-files/~$IOPH_Revised_Manuscript_765.docx` |
+| `~$NAL_PAPER.docx` | `other_files/temp-office-files/~$NAL_PAPER.docx` |
+| `~$OIRONET_pitchdeck_deliverable.pptx` | `other_files/temp-office-files/~$OIRONET_pitchdeck_deliverable.pptx` |
