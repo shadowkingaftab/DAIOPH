@@ -17,18 +17,18 @@ Research on running capable AI on resource-constrained hardware: quantization, m
 - `Backend/hardware/energy_manager.py` — power-aware scheduling
 - `Backend/models/optimization/quantization.py` — int8/int4 schemes
 - `Backend/models/optimization/compilation.py` — runtime optimization
-- `Research/benchmarks/devices/` — device baselines
+- `experiments/benchmarks/devices/` — device baselines
 
 ## Related Documentation
 
-- Architecture: `Documentation/docs/architecture/hardware.md`
-- Research overview: `Documentation/docs/Research/research/device_adaptation.md`
+- Architecture: `docs/architecture/hardware.md`
+- Research overview: `docs/Research/research/device_adaptation.md`
 - Benchmarks: [benchmarks.md](benchmarks.md)
 
 ## Getting Started
 
 ```bash
-python Research/benchmarks/devices/benchmark.py --device raspberry_pi_4
+python experiments/benchmarks/devices/benchmark.py --device raspberry_pi_4
 ```
 
 ## Contributing

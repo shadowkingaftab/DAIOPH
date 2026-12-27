@@ -21,8 +21,8 @@ Research on enabling DAIOPH to learn continuously from interactions without cata
 
 ## Related Documentation
 
-- Architecture: `Documentation/docs/architecture/learning.md`
-- Research overview: `Documentation/docs/Research/research/continual_learning.md`
+- Architecture: `docs/architecture/learning.md`
+- Research overview: `docs/Research/research/continual_learning.md`
 - Experiments: [experiments.md](experiments.md)
 
 ## Getting Started

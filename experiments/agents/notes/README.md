@@ -21,8 +21,8 @@ Research on multi-agent collaboration patterns for DAIOPH: role specialization, 
 
 ## Related Documentation
 
-- Architecture: `Documentation/docs/architecture/agents.md`
-- Architecture: `Documentation/docs/architecture/orchestration.md`
+- Architecture: `docs/architecture/agents.md`
+- Architecture: `docs/architecture/orchestration.md`
 - Experiments: [experiments.md](experiments.md)
 
 ## Getting Started

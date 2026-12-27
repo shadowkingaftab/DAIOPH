@@ -22,7 +22,7 @@ Research on distributing DAIOPH across multiple devices and nodes: peer discover
 
 ## Related Documentation
 
-- Architecture: `Documentation/docs/architecture/system.md`
+- Architecture: `docs/architecture/system.md`
 - Experiments: [experiments.md](experiments.md)
 
 ## Getting Started

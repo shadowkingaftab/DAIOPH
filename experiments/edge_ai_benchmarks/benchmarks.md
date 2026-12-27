@@ -2,7 +2,7 @@
 
 ## Benchmark Results
 
-Results are collected via `Research/benchmarks/devices/benchmark.py`. Each entry includes hardware specs, software versions, and methodology.
+Results are collected via `experiments/benchmarks/devices/benchmark.py`. Each entry includes hardware specs, software versions, and methodology.
 
 ## Latency (First Token, ms)
 
@@ -56,5 +56,5 @@ Results are collected via `Research/benchmarks/devices/benchmark.py`. Each entry
 ## Reproducing
 
 ```bash
-python Research/benchmarks/devices/benchmark.py --device <profile> --iterations 100
+python experiments/benchmarks/devices/benchmark.py --device <profile> --iterations 100
 python Operations/scripts/benchmarking/compare.py --baseline results/v1.json

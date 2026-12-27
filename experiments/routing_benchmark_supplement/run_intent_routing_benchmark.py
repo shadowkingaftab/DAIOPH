@@ -22,7 +22,7 @@ from pathlib import Path
 from typing import Any
 
 
-ROOT = Path(__file__).resolve().parents[3]
+ROOT = Path(__file__).resolve().parents[2]
 BACKEND = ROOT / "Backend"
 if str(BACKEND) not in sys.path:
     sys.path.insert(0, str(BACKEND))
@@ -31,7 +31,7 @@ from classifier import _MODEL_ID, classify_prompt, get_classifier  # noqa: E402
 from router import choose_route  # noqa: E402
 
 
-DEFAULT_DATASET = Path(__file__).with_name("datasets") / "intent_routing_60.jsonl"
+DEFAULT_DATASET = Path(__file__).with_name("intent_routing_holdout_60.jsonl")
 
 
 def load_cases(dataset: Path) -> list[dict[str, str]]:

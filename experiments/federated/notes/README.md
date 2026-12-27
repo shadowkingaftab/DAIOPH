@@ -21,8 +21,8 @@ Research on privacy-preserving collaborative learning across DAIOPH devices: Fed
 
 ## Related Documentation
 
-- Architecture: `Documentation/docs/architecture/federation.md`
-- Decision record: `Documentation/docs/decisions/ADR-004-federation.md`
+- Architecture: `docs/architecture/federation.md`
+- Decision record: `docs/decisions/ADR-004-federation.md`
 - Experiments: [experiments.md](experiments.md)
 
 ## Getting Started

@@ -21,8 +21,8 @@ This directory contains research on DAIOPH's liquid intelligence: continuously a
 
 ## Related Documentation
 
-- Architecture: `Documentation/docs/architecture/liquid.md`
-- Research overview: `Documentation/docs/Research/research/liquid_intelligence.md`
+- Architecture: `docs/architecture/liquid.md`
+- Research overview: `docs/Research/research/liquid_intelligence.md`
 - Experiments: [experiments.md](experiments.md)
 
 ## Getting Started
@@ -35,4 +35,4 @@ python Research/experiments/liquid/run_adaptation_study.py
 
 ## Contributing
 
-New findings should update both `experiments.md` (results) and `Documentation/docs/Research/research/liquid_intelligence.md` (theory).
+New findings should update both `experiments.md` (results) and `docs/Research/research/liquid_intelligence.md` (theory).
