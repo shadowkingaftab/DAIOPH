@@ -64,13 +64,13 @@ The API is now available at `http://localhost:8000` with docs at `/docs`.
 
 ```bash
 # All tests
-pytest Quality/tests/
+pytest tests/
 
 # Unit tests only
-pytest Quality/tests/unit/
+pytest tests/unit/
 
 # With coverage
-pytest --cov=. Quality/tests/
+pytest --cov=. tests/
 ```
 
 ### Linting & Formatting

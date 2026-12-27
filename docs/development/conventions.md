@@ -57,10 +57,10 @@ raise ModelLoadError(
 
 ## Testing Conventions
 
-- Test files mirror source structure: `Quality/tests/unit/test_<module>.py`
+- Test files mirror source structure: `tests/unit/test_<module>.py`
 - Test classes: `Test<Feature>`
 - Test methods: `test_<behavior>`
-- Use fixtures from `Quality/tests/fixtures/`
+- Use fixtures from `tests/fixtures/`
 - Async tests use `pytest-asyncio`
 
 ## Configuration
@@ -71,7 +71,7 @@ raise ModelLoadError(
 
 ## Git Conventions
 
-- Branch naming: `feature/<name>`, `fix/<name>`, `Documentation/docs/<name>`
+- Branch naming: `feature/<name>`, `fix/<name>`, `docs/<name>`
 - Commit messages: imperative mood, conventional commits style
   - `feat: add liquid adaptation controller`
   - `fix: prevent memory leak in replay buffer`
@@ -79,6 +79,6 @@ raise ModelLoadError(
 
 ## Documentation
 
-- Public APIs documented in `Documentation/docs/api/`
-- Architecture decisions in `Documentation/docs/decisions/` (ADRs)
+- Public APIs documented in `docs/api/`
+- Architecture decisions in `docs/decisions/` (ADRs)
 - Update relevant docs with behavior changes

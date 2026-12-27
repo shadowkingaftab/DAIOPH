@@ -71,7 +71,7 @@ These learned profiles persist and improve over time.
 
 ## Benchmarking
 
-Device benchmarks in `Research/benchmarks/devices/` establish baselines:
+Device benchmarks in `experiments/benchmarks/devices/` establish baselines:
 - Latency percentiles per model/device combination
 - Memory usage curves
 - Energy consumption per interaction

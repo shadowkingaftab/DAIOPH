@@ -83,4 +83,4 @@ Desktop-specific settings in the app config:
 
 1. Quit from tray menu
 2. Remove application directory
-3. Optionally remove `Research/data/` directory (contains memories)
+3. Optionally remove `data/research/` directory (contains memories)

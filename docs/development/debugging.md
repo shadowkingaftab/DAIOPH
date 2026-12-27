@@ -50,8 +50,8 @@ Prometheus-compatible metrics at `:9090` (`Backend/observability/metrics/metrics
 ```
 ERROR: ModelLoadError: Failed to load qwen-0.5b
 ```
-- Check disk space: `df -h Research/data/models`
-- Verify model cache: `ls Research/data/Backend/models/`
+- Check disk space: `df -h data/research/models`
+- Verify model cache: `ls data/research/Backend/models/`
 - Re-download: `python Operations/scripts/setup/install_models.py`
 - Check RAM: model may exceed available memory
 
@@ -62,7 +62,7 @@ ERROR: ModelLoadError: Failed to load qwen-0.5b
 - Run benchmark: `python Operations/scripts/benchmarking/run_benchmarks.py`
 
 ### Memory subsystem errors
-- Check database integrity: `sqlite3 Research/data/dev.db "PRAGMA integrity_check;"`
+- Check database integrity: `sqlite3 data/research/dev.db "PRAGMA integrity_check;"`
 - Run migrations: `python Operations/migrations/database/migration_runner.py`
 - Inspect event store for corruption
 

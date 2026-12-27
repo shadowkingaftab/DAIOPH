@@ -66,13 +66,13 @@ ruff check .
 
 ## Testing
 
-Tests live under `Quality/tests/` (unit, integration, system, end-to-end, security,
-resilience). pytest is configured with `testpaths = ["Quality/tests"]`.
+Tests live under `tests/` (unit, integration, system, end-to-end, security,
+resilience). pytest is configured with `testpaths = ["tests"]`.
 
 ```bash
 pytest                       # full suite
-pytest Quality/tests/unit -q         # fast subset during development
-pytest Quality/tests/unit/test_memory.py -q
+pytest tests/unit -q         # fast subset during development
+pytest tests/unit/test_memory.py -q
 ```
 
 Guidelines:

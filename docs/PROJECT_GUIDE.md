@@ -123,7 +123,7 @@ The practical form of intelligence is thus **policy-guided orchestration plus mo
 | Local generation raises an error or returns suspiciously short output | Refiner-based replanning and one retry pass | May simplify a failed task or add an intermediate step. | Word count is a weak correctness measure; the second plan can be wrong too. | Bound refinement attempts; preserve original result; use task-specific validators and report unresolved failure. |
 | Model/service outage | Retry then configured alternate route | Recovers from transient Backend/network/provider/native-library faults. | Fallback can violate privacy policy or silently lower quality. | Respect a user/policy remote-use gate and label fallback/degraded quality. |
 
-No single method dominates. Rules are deterministic but brittle; templates are predictable but narrow; learned classifiers generalize better but require Research/data/calibration; LLM planners understand phrasing but can hallucinate graph structure. The platform’s intended solution is a **cascade**: use the least complex method that is adequate, validate its output, and move to a bounded alternative when it fails.
+No single method dominates. Rules are deterministic but brittle; templates are predictable but narrow; learned classifiers generalize better but require data/research/calibration; LLM planners understand phrasing but can hallucinate graph structure. The platform’s intended solution is a **cascade**: use the least complex method that is adequate, validate its output, and move to a bounded alternative when it fails.
 
 ### Planning and self-refinement workflow
 
@@ -257,12 +257,12 @@ This workflow synthesizes the intended components from `Backend/learning/`, `Bac
 | Local/cloud models | Qwen GGUF/llama.cpp and Grok integration in the original lineage; provider seams in newer modules. | That model files are checked in, credentials exist, a service is reachable, or all providers are supported in every app. |
 | Memory and knowledge | Multiple stores, indexes, retrieval, privacy, consolidation, and provenance modules. | That a running app persists user conversations through all these layers. |
 | Learning/federation | Training scripts, feedback and continual-learning modules, federated client/server code and configs. | That background Backend/learning/federation is enabled, privacy guarantees are achieved, or training improved a model. |
-| Security/resilience | Auth, permission, sandbox, audit, retry, recovery, and health packages plus Quality/tests/docs. | That every UI/API/tool invokes those controls. |
+| Security/resilience | Auth, permission, sandbox, audit, retry, recovery, and health packages plus tests/docs. | That every UI/API/tool invokes those controls. |
 | Web/desktop/mobile/API | Source trees, schemas/routes, and deployment definitions. | A packaged, integrated, secured, or released product for each target. |
 
 ## Project history and prior interventions
 
-The history below is summarized from Git commit subjects, `Documentation/CHANGELOG.md`, and `Documentation/IMPLEMENTATION_REPORT.md`. It records work that happened; it does not claim every feature still works or remains in the default route.
+The history below is summarized from Git commit subjects, `docs/CHANGELOG.md`, and `docs/IMPLEMENTATION_REPORT.md`. It records work that happened; it does not claim every feature still works or remains in the default route.
 
 ```mermaid
 timeline
@@ -286,11 +286,11 @@ timeline
 |---|---|---|---|
 | Baseline router | Added an intent classifier, route selection, Streamlit dashboard, and request logging. | `classifier.py`, `router.py`, `Frontend/streamlit_app.py`, `logger.py`; first commits in history. | Choose a local or cloud path instead of sending all prompts to one model. |
 | Local/cloud inference | Added Qwen GGUF inference and Grok API access, then model/configuration and download handling. | `qwen_oda.py`, `grok_cloud.py`, `.env.example`, `requirements.txt`. | Provide local inference with an optional remote route and fallback behavior. |
-| Deployment repair | Iterated on Python version, native wheels, dependency size, Streamlit build limits, lazy loading, and model reuse. | May 9–24 commits; `Documentation/IMPLEMENTATION_REPORT.md`; cached model loading in app code. | Run within constrained hosting and avoid repeated model allocations. |
+| Deployment repair | Iterated on Python version, native wheels, dependency size, Streamlit build limits, lazy loading, and model reuse. | May 9–24 commits; `docs/IMPLEMENTATION_REPORT.md`; cached model loading in app code. | Run within constrained hosting and avoid repeated model allocations. |
 | Multi-step execution | Added decomposers, dependency graphs, parallel branches, retry/fallback, output stitching, progress/metrics, and graph visualizations. | `Backend/core/hybrid_orchestrator.py`, `Backend/unified_orchestrator/`, `Backend/smart_orchestrator/`, `Backend/execution/`; report and history. | Handle compound prompts and expose intermediate execution. |
 | Multimodal app input | Added or explored PDF/image/voice paths, OCR, conversation context, and language helpers. | `chatbot_app.py`, `Backend/utils/`, `Backend/multi_modal/`, `Backend/multimodal/`. | Let users supply documents and other input types beyond plain text. |
-| Platform expansion | Added typed contracts, kernel, agent roles, Backend/memory/Backend/knowledge/learning, hardware, APIs, Backend/tools/plugins, security, resilience, evaluation, deployment, and research trees. | August commits; `Documentation/docs/architecture/`, `Documentation/docs/decisions/`, package folders. | Explore a more modular and portable platform beyond the initial dashboard. |
-| Documentation refresh | Reworked public project orientation and architecture notes. | September commits; `README.md`, `Documentation/ARCHITECTURE.md`. | Explain breadth and maturity more clearly. |
+| Platform expansion | Added typed contracts, kernel, agent roles, Backend/memory/Backend/knowledge/learning, hardware, APIs, Backend/tools/plugins, security, resilience, evaluation, deployment, and research trees. | August commits; `docs/architecture/`, `docs/decisions/`, package folders. | Explore a more modular and portable platform beyond the initial dashboard. |
+| Documentation refresh | Reworked public project orientation and architecture notes. | September commits; `README.md`, `docs/ARCHITECTURE.md`. | Explain breadth and maturity more clearly. |
 
 The implementation report describes four generations: (1) classifier/router, (2) unified DAG orchestrator, (3) smart decomposer/router with telemetry, and (4) local planner/executor/refiner. These are separate implementations, not four stages executed in series. The report’s “pinnacle” language is historical opinion, not a validation result.
 
@@ -403,7 +403,7 @@ The newer `Backend/orchestration/planning/planner.py` has two actual strategies:
 | `Backend/runtime/`, `Backend/hardware/`, `Backend/os_layer/` | Platform/acceleration/resource management, device detection and CPU/GPU/energy support, filesystem/app/desktop/automation abstractions. |
 | `Backend/tools/`, `Backend/plugins/` | Tool schemas/registry/permissions/discovery/health and filesystem/web/system/developer/productivity/communication tools; official plugin examples. |
 | `Backend/security/`, `Backend/resilience/` | Authn/authz, encryption, secrets, privacy, sandboxing, threat detection, audit; retry/fallback/circuit breaker/health/failure/recovery/chaos components. |
-| `Backend/observability/`, `Research/evaluation/`, `Research/benchmarks/` | Logging/tracing/metrics/privacy filtering and dashboards; evaluation runners; latency/Backend/memory/throughput/energy/device benchmark scripts. |
+| `Backend/observability/`, `Research/evaluation/`, `experiments/benchmarks/` | Logging/tracing/metrics/privacy filtering and dashboards; evaluation runners; latency/Backend/memory/throughput/energy/device benchmark scripts. |
 
 ## End-user apps and API surfaces
 
@@ -485,12 +485,12 @@ Security code is divided into authentication, authorization, privacy, sandbox, e
 | `Backend/agents/` | Role-based agents and shared agent abstractions |
 | `Backend/APIs/` | REST, WebSocket, events, gRPC and schemas |
 | `Frontend/apps/` | Streamlit, CLI, web, desktop and mobile applications |
-| `Research/benchmarks/`, `Research/evaluation/`, `Quality/tests/` | Performance and functional evaluation assets |
+| `experiments/benchmarks/`, `Research/evaluation/`, `tests/` | Performance and functional evaluation assets |
 | `Operations/configs/` | Development, testing, production, edge, privacy and federation settings |
 | `Backend/core/` | Kernel, contracts, identity, config, errors and legacy hybrid orchestrator |
-| `Research/data/`, `Research/training/` | Sample datasets and classifier-training code |
+| `data/research/`, `Research/training/` | Sample datasets and classifier-training code |
 | `Operations/deployment/` | Docker, edge scripts, Kubernetes/Helm and Terraform assets |
-| `Documentation/docs/` | Architecture, ADRs, API, development, research and deployment docs |
+| `docs/` | Architecture, ADRs, API, development, research and deployment docs |
 | `Backend/execution/`, `Backend/orchestration/` | DAG/task execution and newer orchestration services |
 | `Research/experiments/`, `Research/research/` | Experimental code/configuration and explanatory research notes |
 | `Backend/federated/`, `Backend/network/` | Federated learning and peer/distributed transport code |
@@ -1177,43 +1177,43 @@ Backend/utils/logger.py
 Backend/utils/pdf_parser.py
 docker-compose.yml
 Dockerfile
-Documentation/ARCHITECTURE.md
-Documentation/CHANGELOG.md
-Documentation/CONTRIBUTING.md
-Documentation/docs/api/events.md
-Documentation/docs/api/rest.md
-Documentation/docs/api/websocket.md
-Documentation/docs/architecture.md
-Documentation/docs/architecture/agents.md
-Documentation/docs/architecture/federation.md
-Documentation/docs/architecture/hardware.md
-Documentation/docs/architecture/intelligence.md
-Documentation/docs/architecture/kernel.md
-Documentation/docs/architecture/learning.md
-Documentation/docs/architecture/liquid.md
-Documentation/docs/architecture/memory.md
-Documentation/docs/architecture/multimodal.md
-Documentation/docs/architecture/orchestration.md
-Documentation/docs/architecture/os_layer.md
-Documentation/docs/architecture/resilience.md
-Documentation/docs/architecture/security.md
-Documentation/docs/architecture/system.md
-Documentation/docs/decisions/ADR-001-kernel.md
-Documentation/docs/decisions/ADR-002-memory.md
-Documentation/docs/decisions/ADR-003-orchestration.md
-Documentation/docs/decisions/ADR-004-federation.md
-Documentation/docs/deployment/cloud.md
-Documentation/docs/deployment/desktop.md
-Documentation/docs/deployment/edge.md
-Documentation/docs/development/conventions.md
-Documentation/docs/development/debugging.md
-Documentation/docs/development/setup.md
-Documentation/docs/PROJECT_GUIDE.md
-Documentation/docs/research/continual_learning.md
-Documentation/docs/research/device_adaptation.md
-Documentation/docs/research/liquid_intelligence.md
-Documentation/IMPLEMENTATION_REPORT.md
-Documentation/SECURITY.md
+docs/ARCHITECTURE.md
+docs/CHANGELOG.md
+docs/CONTRIBUTING.md
+docs/api/events.md
+docs/api/rest.md
+docs/api/websocket.md
+docs/guides/architecture.md
+docs/architecture/agents.md
+docs/architecture/federation.md
+docs/architecture/hardware.md
+docs/architecture/intelligence.md
+docs/architecture/kernel.md
+docs/architecture/learning.md
+docs/architecture/liquid.md
+docs/architecture/memory.md
+docs/architecture/multimodal.md
+docs/architecture/orchestration.md
+docs/architecture/os_layer.md
+docs/architecture/resilience.md
+docs/architecture/security.md
+docs/architecture/system.md
+docs/decisions/ADR-001-kernel.md
+docs/decisions/ADR-002-memory.md
+docs/decisions/ADR-003-orchestration.md
+docs/decisions/ADR-004-federation.md
+docs/deployment/cloud.md
+docs/deployment/desktop.md
+docs/deployment/edge.md
+docs/development/conventions.md
+docs/development/debugging.md
+docs/development/setup.md
+docs/PROJECT_GUIDE.md
+docs/research/continual_learning.md
+docs/research/device_adaptation.md
+docs/research/liquid_intelligence.md
+docs/IMPLEMENTATION_REPORT.md
+docs/SECURITY.md
 Frontend/app.py
 Frontend/apps/cli/commands.py
 Frontend/apps/cli/formatter.py
@@ -1353,69 +1353,69 @@ Operations/scripts/training/build_dataset.py
 Operations/scripts/training/train_intent.py
 Operations/scripts/training/train_liquid.py
 pyproject.toml
-Quality/tests/__init__.py
-Quality/tests/end_to_end/test_agent.py
-Quality/tests/end_to_end/test_chat.py
-Quality/tests/end_to_end/test_offline.py
-Quality/tests/fixtures/devices.json
-Quality/tests/fixtures/interactions.json
-Quality/tests/fixtures/prompts.json
-Quality/tests/integration/test_memory_learning.py
-Quality/tests/integration/test_multimodal.py
-Quality/tests/integration/test_pipeline.py
-Quality/tests/integration/test_tools.py
-Quality/tests/resilience/test_chaos.py
-Quality/tests/resilience/test_fallback.py
-Quality/tests/resilience/test_recovery.py
-Quality/tests/security/test_injection.py
-Quality/tests/security/test_permissions.py
-Quality/tests/security/test_sandbox.py
-Quality/tests/system/test_kernel.py
-Quality/tests/system/test_runtime.py
-Quality/tests/test_federated.py
-Quality/tests/test_hardware_optimizer.py
-Quality/tests/test_liquid_engine.py
-Quality/tests/test_multi_modal.py
-Quality/tests/unit/test_api_layer.py
-Quality/tests/unit/test_hardware.py
-Quality/tests/unit/test_intent.py
-Quality/tests/unit/test_learning.py
-Quality/tests/unit/test_liquid_engine.py
-Quality/tests/unit/test_memory.py
-Quality/tests/unit/test_orchestration.py
-Quality/tests/unit/test_orchestrator.py
-Quality/tests/unit/test_role_agents.py
-Quality/tests/unit/test_security_resilience.py
+tests/__init__.py
+tests/end_to_end/test_agent.py
+tests/end_to_end/test_chat.py
+tests/end_to_end/test_offline.py
+tests/fixtures/devices.json
+tests/fixtures/interactions.json
+tests/fixtures/prompts.json
+tests/integration/test_memory_learning.py
+tests/integration/test_multimodal.py
+tests/integration/test_pipeline.py
+tests/integration/test_tools.py
+tests/resilience/test_chaos.py
+tests/resilience/test_fallback.py
+tests/resilience/test_recovery.py
+tests/security/test_injection.py
+tests/security/test_permissions.py
+tests/security/test_sandbox.py
+tests/system/test_kernel.py
+tests/system/test_runtime.py
+tests/test_federated.py
+tests/test_hardware_optimizer.py
+tests/test_liquid_engine.py
+tests/test_multi_modal.py
+tests/unit/test_api_layer.py
+tests/unit/test_hardware.py
+tests/unit/test_intent.py
+tests/unit/test_learning.py
+tests/unit/test_liquid_engine.py
+tests/unit/test_memory.py
+tests/unit/test_orchestration.py
+tests/unit/test_orchestrator.py
+tests/unit/test_role_agents.py
+tests/unit/test_security_resilience.py
 README.md
 requirements.txt
 Research/agents/experiments.md
 Research/agents/README.md
-Research/benchmarks/devices/benchmark.py
-Research/benchmarks/devices/devices.yaml
-Research/benchmarks/energy/benchmark.py
-Research/benchmarks/energy/config.yaml
-Research/benchmarks/latency/benchmark.py
-Research/benchmarks/latency/config.yaml
-Research/benchmarks/memory/benchmark.py
-Research/benchmarks/memory/config.yaml
-Research/benchmarks/throughput/benchmark.py
-Research/benchmarks/throughput/config.yaml
+experiments/benchmarks/devices/benchmark.py
+experiments/benchmarks/devices/devices.yaml
+experiments/benchmarks/energy/benchmark.py
+experiments/benchmarks/energy/config.yaml
+experiments/benchmarks/latency/benchmark.py
+experiments/benchmarks/latency/config.yaml
+experiments/benchmarks/memory/benchmark.py
+experiments/benchmarks/memory/config.yaml
+experiments/benchmarks/throughput/benchmark.py
+experiments/benchmarks/throughput/config.yaml
 Research/continual_learning/experiments.md
 Research/continual_learning/README.md
-Research/data/cache/.gitkeep
-Research/data/checkpoints/.gitkeep
-Research/data/datasets/evaluation.json
-Research/data/datasets/feedback.json
-Research/data/datasets/intents.json
-Research/data/exports/.gitkeep
-Research/data/feedback/.gitkeep
-Research/data/interactions/.gitkeep
-Research/data/processed/.gitkeep
-Research/data/raw/.gitkeep
+data/research/cache/.gitkeep
+data/research/checkpoints/.gitkeep
+data/research/datasets/evaluation.json
+data/research/datasets/feedback.json
+data/research/datasets/intents.json
+data/research/exports/.gitkeep
+data/research/feedback/.gitkeep
+data/research/interactions/.gitkeep
+data/research/processed/.gitkeep
+data/research/raw/.gitkeep
 Research/distributed_ai/experiments.md
 Research/distributed_ai/README.md
-Research/edge_ai/benchmarks.md
-Research/edge_ai/README.md
+experiments/edge_ai_benchmarks/benchmarks.md
+experiments/edge_ai_benchmarks/README.md
 Research/evaluation/benchmarks/benchmark_report.py
 Research/evaluation/benchmarks/benchmark_runner.py
 Research/evaluation/benchmarks/benchmark_suite.py
@@ -1440,8 +1440,8 @@ Research/evaluation/security/authorization.py
 Research/evaluation/security/injection.py
 Research/evaluation/security/isolation.py
 Research/evaluator.py
-Research/experiments/agents/config.yaml
-Research/experiments/agents/experiment.py
+experiments/agents/runner/config.yaml
+experiments/agents/runner/experiment.py
 Research/experiments/continual_learning/config.yaml
 Research/experiments/continual_learning/experiment.py
 Research/experiments/federated/config.yaml
@@ -1454,11 +1454,11 @@ Research/federated_learning/experiments.md
 Research/federated_learning/README.md
 Research/liquid_intelligence/experiments.md
 Research/liquid_intelligence/README.md
-Research/scratchpad/_gen_batch7.py
-Research/scratchpad/lines_check.txt
-Research/scratchpad/scratch.py
-Research/scratchpad/scratch2.py
-Research/scratchpad/scratch_test.py
+archive/research-scratchpad/_gen_batch7.py
+archive/research-scratchpad/lines_check.txt
+archive/research-scratchpad/scratch.py
+archive/research-scratchpad/scratch2.py
+archive/research-scratchpad/scratch_test.py
 Research/training/_patch_dashboard.py
 Research/training/domain_dataset.json
 Research/training/train_classifier.py
@@ -1480,7 +1480,7 @@ Copy-Item .env.example .env
 streamlit run Frontend/streamlit_app.py
 ```
 
-`Documentation/CONTRIBUTING.md` instead recommends `uv sync --extra dev`, which uses `pyproject.toml` and `uv.lock`. These dependency declarations have drifted: `requirements.txt` comments out some audio/OCR dependencies, while `pyproject.toml` declares another set. A clean install may not support every optional input in every app. The root `Frontend/app.py` imports `speech_recognition` and `pytesseract` directly; inspect/install those optional system and Python dependencies before choosing it. The main README’s `Frontend/streamlit_app.py` is the safer documented launch target.
+`docs/CONTRIBUTING.md` instead recommends `uv sync --extra dev`, which uses `pyproject.toml` and `uv.lock`. These dependency declarations have drifted: `requirements.txt` comments out some audio/OCR dependencies, while `pyproject.toml` declares another set. A clean install may not support every optional input in every app. The root `Frontend/app.py` imports `speech_recognition` and `pytesseract` directly; inspect/install those optional system and Python dependencies before choosing it. The main README’s `Frontend/streamlit_app.py` is the safer documented launch target.
 
 ### Model and service settings
 
@@ -1492,13 +1492,13 @@ streamlit run Frontend/streamlit_app.py
 
 ### Development and verification assets
 
-- `Quality/tests/` contains unit, integration, system, end-to-end, security and resilience tests. Fixtures live in `Quality/tests/fixtures/`.
+- `tests/` contains unit, integration, system, end-to-end, security and resilience tests. Fixtures live in `tests/fixtures/`.
 - `Research/evaluation/` contains task/intent/reasoning, learning, multimodal, orchestration, security and benchmark runners.
-- `Research/benchmarks/` contains latency, memory, throughput, energy and device harnesses.
+- `experiments/benchmarks/` contains latency, memory, throughput, energy and device harnesses.
 - `Operations/scripts/` contains setup, training, evaluation, benchmarking, maintenance and development entry points.
-- `Documentation/CONTRIBUTING.md` documents `pytest`, Ruff, mypy and CI workflows. This guide was not validated by running the test suite.
+- `docs/CONTRIBUTING.md` documents `pytest`, Ruff, mypy and CI workflows. This guide was not validated by running the test suite.
 
-Some files show the gap between intended and implemented operations: `Operations/scripts/development/dev_server.py` has a `main()` that only passes; `Backend/execution/task_scheduler.py` is a placeholder; `Quality/tests/unit/test_orchestrator.py` has test methods containing only `pass`. Those are not working server/scheduler/tests despite their names.
+Some files show the gap between intended and implemented operations: `Operations/scripts/development/dev_server.py` has a `main()` that only passes; `Backend/execution/task_scheduler.py` is a placeholder; `tests/unit/test_orchestrator.py` has test methods containing only `pass`. Those are not working server/scheduler/tests despite their names.
 
 ### Deployment definitions
 
@@ -1512,7 +1512,7 @@ The two current Streamlit entry-point files had embedded provider credentials in
 
 Other security boundaries to verify before deployment:
 
-- `Documentation/SECURITY.md` states tools should be least-privileged and APIs should not be exposed publicly without authentication. Some docs describe middleware protections, but `Backend/APIs/rest/app.py` itself is a simple route registry and does not construct the FastAPI app shown in the docs.
+- `docs/SECURITY.md` states tools should be least-privileged and APIs should not be exposed publicly without authentication. Some docs describe middleware protections, but `Backend/APIs/rest/app.py` itself is a simple route registry and does not construct the FastAPI app shown in the docs.
 - Local GGUF loading invokes native inference code; only load trusted model files.
 - PDF, image, audio, sensor and OS automation paths may handle sensitive data or invoke external services. Inspect whether each path is local and what it logs/transmits.
 - Memory encryption, retention, deletion, consent and permissions modules must be wired to the application and persistent store to provide actual protection.
@@ -1537,7 +1537,7 @@ These are code/document mismatches useful for anyone evaluating or extending the
 
 ### Explicitly recorded in project docs
 
-The `Documentation/CHANGELOG.md` Unreleased section plans to fill out Backend/orchestration/agent runtime, harden REST/WebSocket and schemas, complete authentication/authorization/sandbox/audit, add circuit breakers/checkpoints/chaos coverage, and build a capability-gated multimodal pipeline. `Documentation/IMPLEMENTATION_REPORT.md` proposes hardware acceleration across CUDA/ROCm/Metal, dataset generation from execution feedback, and human preference feedback to tune routing. Architecture/research materials add continual learning, device adaptation, liquid intelligence, distributed/federated learning, stronger agent workflows and cross-platform operation.
+The `docs/CHANGELOG.md` Unreleased section plans to fill out Backend/orchestration/agent runtime, harden REST/WebSocket and schemas, complete authentication/authorization/sandbox/audit, add circuit breakers/checkpoints/chaos coverage, and build a capability-gated multimodal pipeline. `docs/IMPLEMENTATION_REPORT.md` proposes hardware acceleration across CUDA/ROCm/Metal, dataset generation from execution feedback, and human preference feedback to tune routing. Architecture/research materials add continual learning, device adaptation, liquid intelligence, distributed/federated learning, stronger agent workflows and cross-platform operation.
 
 ### Practical order suggested by current code gaps
 
@@ -1564,13 +1564,13 @@ flowchart LR
 ## Reference documents
 
 - [`README.md`](../README.md) — quick start and concise project overview.
-- [`Documentation/ARCHITECTURE.md`](../ARCHITECTURE.md), [`Documentation/docs/architecture/`](architecture.md) — architectural map and subsystem notes.
-- [`Documentation/IMPLEMENTATION_REPORT.md`](../IMPLEMENTATION_REPORT.md) — historical account of the four orchestration workflows.
-- [`Documentation/CHANGELOG.md`](../CHANGELOG.md) — release baseline and declared unreleased work.
-- [`Documentation/docs/decisions/`](decisions/) — kernel, memory, orchestration and federation ADRs, including trade-offs.
-- [`Documentation/docs/api/`](api/), [`Documentation/docs/development/`](development/), [`Documentation/docs/Operations/deployment/`](Operations/deployment/) — API, contributor, and deployment references.
+- [`docs/ARCHITECTURE.md`](../ARCHITECTURE.md), [`docs/architecture/`](architecture.md) — architectural map and subsystem notes.
+- [`docs/IMPLEMENTATION_REPORT.md`](../IMPLEMENTATION_REPORT.md) — historical account of the four orchestration workflows.
+- [`docs/CHANGELOG.md`](../CHANGELOG.md) — release baseline and declared unreleased work.
+- [`docs/decisions/`](decisions/) — kernel, memory, orchestration and federation ADRs, including trade-offs.
+- [`docs/api/`](api/), [`docs/development/`](development/), [`docs/Operations/deployment/`](Operations/deployment/) — API, contributor, and deployment references.
 - [`Research/research/`](../Research/research/) and [`Research/experiments/`](../Research/experiments/) — exploratory notes, experiment definitions, and benchmark descriptions.
-- [`Documentation/CONTRIBUTING.md`](../CONTRIBUTING.md), [`SECURITY.md`](../SECURITY.md), [`LICENSE`](../LICENSE).
+- [`docs/CONTRIBUTING.md`](../CONTRIBUTING.md), [`SECURITY.md`](../SECURITY.md), [`LICENSE`](../LICENSE).
 
 ## Part II — Project dossier: vision, scope, program and difficulty
 

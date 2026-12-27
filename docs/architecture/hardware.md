@@ -63,4 +63,4 @@ Hardware profiles are defined in `Operations/configs/hardware_profiles.yaml` and
 
 ## Benchmarks
 
-Performance baselines per device class are maintained in `Research/benchmarks/devices/` with latency, throughput, memory, and energy measurements.
+Performance baselines per device class are maintained in `experiments/benchmarks/devices/` with latency, throughput, memory, and energy measurements.

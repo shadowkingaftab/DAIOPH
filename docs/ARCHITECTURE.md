@@ -6,8 +6,8 @@ models** (Qwen2-0.5B / Qwen-1.8B GGUF via llama.cpp) and **cloud models**
 (xAI Grok API), with graceful cloud-to-local fallback at every layer.
 
 This document is the top-level overview. Detailed per-subsystem notes live in
-[`Documentation/docs/architecture/`](Documentation/docs/architecture/) and decision records in
-[`Documentation/docs/decisions/`](Documentation/docs/decisions/).
+[`docs/architecture/`](docs/architecture/) and decision records in
+[`docs/decisions/`](docs/decisions/).
 
 ---
 
@@ -87,7 +87,7 @@ This document is the top-level overview. Detailed per-subsystem notes live in
 | `Backend/plugins/` | Official plugin manifests/scaffolds and community plugin docs |
 | `Operations/configs/` | Environment profiles (development/testing/production/edge/federated) |
 | `Operations/deployment/` | Docker, Kubernetes/Helm, Terraform, edge installers |
-| `Quality/tests/` | Unit, integration, system, end-to-end, security, resilience suites |
+| `tests/` | Unit, integration, system, end-to-end, security, resilience suites |
 
 ## Request Data Flow
 

@@ -9,7 +9,7 @@
 ## Inputs not available (important)
 - **Reviewer comments were not attached.** The letter is built from the brief's issue list. Replace the headings with verbatim comments and their numbering. Confirm that no reviewer concern is missing.
 - **Response-to-reviewers draft was not attached.**
-- **Repository evidence was not accessible** (no `Research/edge_ai/...` files in this environment). All numbers come from the brief's verified summary and the manuscript. They were not re-checked against `routing_summary.json`, the CSVs, or the run manifests. Check them before submission.
+- **Repository evidence was not accessible** (no `experiments/edge_ai_benchmarks/...` files in this environment). All numbers come from the brief's verified summary and the manuscript. They were not re-checked against `routing_summary.json`, the CSVs, or the run manifests. Check them before submission.
 
 ## Bracketed items to complete in the manuscript
 1. Section VI-B: how the 60 prompts were assembled, and the criteria for each route label.

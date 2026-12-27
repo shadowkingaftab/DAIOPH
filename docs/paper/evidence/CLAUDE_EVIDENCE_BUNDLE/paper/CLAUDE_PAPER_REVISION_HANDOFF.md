@@ -34,11 +34,11 @@ Check these files directly before finalizing numerical statements. The paths bel
 
 ### Routing benchmark
 
-- Summary: `Research/edge_ai/evaluation/results/holdout/routing_summary.json`
-- Per-prompt outcomes: `Research/edge_ai/evaluation/results/holdout/routing_results.csv`
-- Confusion matrix and table: `Research/edge_ai/evaluation/results/holdout/route_confusion_matrix.csv`, `routing_table.md`
-- Prompt set: `Research/edge_ai/evaluation/datasets/intent_routing_holdout_60.jsonl`
-- Runner: `Research/edge_ai/evaluation/run_intent_routing_benchmark.py`
+- Summary: `experiments/edge_ai_benchmarks/evaluation/results/holdout/routing_summary.json`
+- Per-prompt outcomes: `experiments/edge_ai_benchmarks/evaluation/results/holdout/routing_results.csv`
+- Confusion matrix and table: `experiments/edge_ai_benchmarks/evaluation/results/holdout/route_confusion_matrix.csv`, `routing_table.md`
+- Prompt set: `experiments/edge_ai_benchmarks/evaluation/datasets/intent_routing_holdout_60.jsonl`
+- Runner: `experiments/edge_ai_benchmarks/evaluation/run_intent_routing_benchmark.py`
 - Verified summary: the fixed holdout contains 60 labeled prompts; the decision-only router matched 59 (98.33%). Category results are 20/20, 20/20, and 19/20. The classifier is `typeform/distilbert-base-uncased-mnli`; mode is local decision-only. Its mean classification latency is 1134.32 ms and p95 is 1441.33 ms.
 - The manuscript says one author labeled the prompts before evaluation. There was no second annotator and no inter-annotator agreement score. Describe it as a fixed, limited benchmark, not a broad robustness or task-success result. Routing accuracy measures agreement with route labels; it is not answer quality, factuality, or completion rate. The prompt set is present in the repository. Do not call it an independently constructed adversarial benchmark.
 
@@ -46,12 +46,12 @@ Check these files directly before finalizing numerical statements. The paths bel
 
 - Earlier manuscript comparison: local 4.8 s, cloud 2.0 s, hybrid 2.4 s, for 20 prompts and five runs per prompt. These are manuscript-reported values; the matching raw per-run records and run manifest are unavailable in the audited repository snapshot. If retained, call them provisional, state that local was slower in those reported means, and do not invent variability, percentiles, prompt/output lengths, confidence intervals, or a matched configuration.
 - Separately recorded local-only run:
-  - `Research/edge_ai/evaluation/results/end_to_end_latency_local_only_5iter_20260927/summary.json`
-  - `Research/edge_ai/evaluation/results/end_to_end_latency_local_only_5iter_20260927/raw_measurements.csv`
+  - `experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency_local_only_5iter_20260927/summary.json`
+  - `experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency_local_only_5iter_20260927/raw_measurements.csv`
   - 30 prompts × 5 measured iterations; 150 successful, zero failed. Model `Qwen2-0.5B-Instruct-GGUF`; quantization `q4_k_m`; 2 threads; batch 256; context 2048; 0 GPU layers. Mean 1562.226 ms; median 707.264 ms; standard deviation 1986.808 ms; p95 6622.974 ms. This is a different prompt set and a local-only run. Report it separately; it cannot verify the older three-route means.
 - Separate failed hybrid run:
-  - `Research/edge_ai/evaluation/results/end_to_end_latency_resume_20260927_202617/summary.json`
-  - `Research/edge_ai/evaluation/results/end_to_end_latency_resume_20260927_202617/raw_measurements.csv`
+  - `experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency_resume_20260927_202617/summary.json`
+  - `experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency_resume_20260927_202617/raw_measurements.csv`
   - 300 attempts, zero succeeded, 300 failed. The provider/model was Google Gemini `gemini-3.8-flash`; logs show HTTP 429 free-tier quota exhaustion. It yields no valid latency estimate. Keep it separate from the older Grok comparison. It does not establish that all cloud services are unaffordable or unreliable.
 - Do not claim a measured local-first latency benefit. Privacy, offline use, data control, and possible API cost are design motivations unless measured directly.
 

@@ -8,76 +8,76 @@ Directory CreationTime is reported as observed filesystem metadata and can chang
 
 ## Run/result directory inventory and complete file lists
 
-### Research/edge_ai/evaluation/results/end_to_end_latency
+### experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency
 - CreationTime observed: 2026-09-27T06:32:33.835Z; LastWriteTime: 2026-09-27T13:03:38.486Z
 - Complete files:
-  - Research/edge_ai/evaluation/results/end_to_end_latency/benchmark_stderr.log
-  - Research/edge_ai/evaluation/results/end_to_end_latency/benchmark_stdout.log
-  - Research/edge_ai/evaluation/results/end_to_end_latency/raw_measurements.csv
-  - Research/edge_ai/evaluation/results/end_to_end_latency/summary.json
+  - experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency/benchmark_stderr.log
+  - experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency/benchmark_stdout.log
+  - experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency/raw_measurements.csv
+  - experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency/summary.json
 
-### Research/edge_ai/evaluation/results/end_to_end_latency_local_only_5iter_20260927
+### experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency_local_only_5iter_20260927
 - CreationTime observed: 2026-09-27T15:30:51.724Z; LastWriteTime: 2026-09-27T15:34:51.960Z
 - Complete files:
-  - Research/edge_ai/evaluation/results/end_to_end_latency_local_only_5iter_20260927/benchmark_stderr.log
-  - Research/edge_ai/evaluation/results/end_to_end_latency_local_only_5iter_20260927/benchmark_stdout.log
-  - Research/edge_ai/evaluation/results/end_to_end_latency_local_only_5iter_20260927/raw_measurements.csv
-  - Research/edge_ai/evaluation/results/end_to_end_latency_local_only_5iter_20260927/summary.json
+  - experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency_local_only_5iter_20260927/benchmark_stderr.log
+  - experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency_local_only_5iter_20260927/benchmark_stdout.log
+  - experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency_local_only_5iter_20260927/raw_measurements.csv
+  - experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency_local_only_5iter_20260927/summary.json
 
-### Research/edge_ai/evaluation/results/end_to_end_latency_resume_20260927_202617
+### experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency_resume_20260927_202617
 - CreationTime observed: 2026-09-27T14:56:17.663Z; LastWriteTime: 2026-09-27T15:20:33.613Z
 - Complete files:
-  - Research/edge_ai/evaluation/results/end_to_end_latency_resume_20260927_202617/benchmark_stderr.log
-  - Research/edge_ai/evaluation/results/end_to_end_latency_resume_20260927_202617/benchmark_stdout.log
-  - Research/edge_ai/evaluation/results/end_to_end_latency_resume_20260927_202617/hybrid_continuation_stderr.log
-  - Research/edge_ai/evaluation/results/end_to_end_latency_resume_20260927_202617/hybrid_continuation_stdout.log
-  - Research/edge_ai/evaluation/results/end_to_end_latency_resume_20260927_202617/raw_measurements.csv
-  - Research/edge_ai/evaluation/results/end_to_end_latency_resume_20260927_202617/summary.json
+  - experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency_resume_20260927_202617/benchmark_stderr.log
+  - experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency_resume_20260927_202617/benchmark_stdout.log
+  - experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency_resume_20260927_202617/hybrid_continuation_stderr.log
+  - experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency_resume_20260927_202617/hybrid_continuation_stdout.log
+  - experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency_resume_20260927_202617/raw_measurements.csv
+  - experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency_resume_20260927_202617/summary.json
 
-### Research/edge_ai/evaluation/results/holdout
+### experiments/edge_ai_benchmarks/evaluation/results/holdout
 - CreationTime observed: 2026-09-27T05:49:23.684Z; LastWriteTime: 2026-09-27T05:50:32.236Z
 - Complete files:
-  - Research/edge_ai/evaluation/results/holdout/diagnosis_report.md
-  - Research/edge_ai/evaluation/results/holdout/route_confusion_matrix.csv
-  - Research/edge_ai/evaluation/results/holdout/routing_results.csv
-  - Research/edge_ai/evaluation/results/holdout/routing_summary.json
-  - Research/edge_ai/evaluation/results/holdout/routing_table.md
+  - experiments/edge_ai_benchmarks/evaluation/results/holdout/diagnosis_report.md
+  - experiments/edge_ai_benchmarks/evaluation/results/holdout/route_confusion_matrix.csv
+  - experiments/edge_ai_benchmarks/evaluation/results/holdout/routing_results.csv
+  - experiments/edge_ai_benchmarks/evaluation/results/holdout/routing_summary.json
+  - experiments/edge_ai_benchmarks/evaluation/results/holdout/routing_table.md
 
-### Research/edge_ai/evaluation/results/holdout_zero_shot
+### experiments/edge_ai_benchmarks/evaluation/results/holdout_zero_shot
 - CreationTime observed: 2026-09-27T05:53:31.486Z; LastWriteTime: 2026-09-27T05:54:31.539Z
 - Complete files:
-  - Research/edge_ai/evaluation/results/holdout_zero_shot/diagnosis_report.md
-  - Research/edge_ai/evaluation/results/holdout_zero_shot/route_confusion_matrix.csv
-  - Research/edge_ai/evaluation/results/holdout_zero_shot/routing_results.csv
-  - Research/edge_ai/evaluation/results/holdout_zero_shot/routing_summary.json
-  - Research/edge_ai/evaluation/results/holdout_zero_shot/routing_table.md
+  - experiments/edge_ai_benchmarks/evaluation/results/holdout_zero_shot/diagnosis_report.md
+  - experiments/edge_ai_benchmarks/evaluation/results/holdout_zero_shot/route_confusion_matrix.csv
+  - experiments/edge_ai_benchmarks/evaluation/results/holdout_zero_shot/routing_results.csv
+  - experiments/edge_ai_benchmarks/evaluation/results/holdout_zero_shot/routing_summary.json
+  - experiments/edge_ai_benchmarks/evaluation/results/holdout_zero_shot/routing_table.md
 
-### Research/edge_ai/evaluation/results/improved
+### experiments/edge_ai_benchmarks/evaluation/results/improved
 - CreationTime observed: 2026-09-27T05:44:10.403Z; LastWriteTime: 2026-09-27T05:44:43.914Z
 - Complete files:
-  - Research/edge_ai/evaluation/results/improved/diagnosis_report.md
-  - Research/edge_ai/evaluation/results/improved/route_confusion_matrix.csv
-  - Research/edge_ai/evaluation/results/improved/routing_results.csv
-  - Research/edge_ai/evaluation/results/improved/routing_summary.json
-  - Research/edge_ai/evaluation/results/improved/routing_table.md
+  - experiments/edge_ai_benchmarks/evaluation/results/improved/diagnosis_report.md
+  - experiments/edge_ai_benchmarks/evaluation/results/improved/route_confusion_matrix.csv
+  - experiments/edge_ai_benchmarks/evaluation/results/improved/routing_results.csv
+  - experiments/edge_ai_benchmarks/evaluation/results/improved/routing_summary.json
+  - experiments/edge_ai_benchmarks/evaluation/results/improved/routing_table.md
 
-### Research/edge_ai/evaluation/results/smoke
+### experiments/edge_ai_benchmarks/evaluation/results/smoke
 - CreationTime observed: 2026-09-27T05:31:48.425Z; LastWriteTime: 2026-09-27T05:31:52.114Z
 - Complete files:
-  - Research/edge_ai/evaluation/results/smoke/diagnosis_report.md
-  - Research/edge_ai/evaluation/results/smoke/route_confusion_matrix.csv
-  - Research/edge_ai/evaluation/results/smoke/routing_results.csv
-  - Research/edge_ai/evaluation/results/smoke/routing_summary.json
-  - Research/edge_ai/evaluation/results/smoke/routing_table.md
+  - experiments/edge_ai_benchmarks/evaluation/results/smoke/diagnosis_report.md
+  - experiments/edge_ai_benchmarks/evaluation/results/smoke/route_confusion_matrix.csv
+  - experiments/edge_ai_benchmarks/evaluation/results/smoke/routing_results.csv
+  - experiments/edge_ai_benchmarks/evaluation/results/smoke/routing_summary.json
+  - experiments/edge_ai_benchmarks/evaluation/results/smoke/routing_table.md
 
-### Research/edge_ai/evaluation/results/today
+### experiments/edge_ai_benchmarks/evaluation/results/today
 - CreationTime observed: 2026-09-27T05:36:08.759Z; LastWriteTime: 2026-09-27T05:37:10.796Z
 - Complete files:
-  - Research/edge_ai/evaluation/results/today/diagnosis_report.md
-  - Research/edge_ai/evaluation/results/today/route_confusion_matrix.csv
-  - Research/edge_ai/evaluation/results/today/routing_results.csv
-  - Research/edge_ai/evaluation/results/today/routing_summary.json
-  - Research/edge_ai/evaluation/results/today/routing_table.md
+  - experiments/edge_ai_benchmarks/evaluation/results/today/diagnosis_report.md
+  - experiments/edge_ai_benchmarks/evaluation/results/today/route_confusion_matrix.csv
+  - experiments/edge_ai_benchmarks/evaluation/results/today/routing_results.csv
+  - experiments/edge_ai_benchmarks/evaluation/results/today/routing_summary.json
+  - experiments/edge_ai_benchmarks/evaluation/results/today/routing_table.md
 
 ### Research/experiments/liquid_streaming/outputs
 - CreationTime observed: 2026-10-24T13:47:28.302Z; LastWriteTime: 2026-10-26T21:19:20.214Z
@@ -223,9 +223,9 @@ Directory CreationTime is reported as observed filesystem metadata and can chang
 
 ## Full file transcriptions and raw record statistics
 
-### Research/edge_ai/evaluation/results/end_to_end_latency
+### experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency
 
-#### Research/edge_ai/evaluation/results/end_to_end_latency/benchmark_stderr.log
+#### experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency/benchmark_stderr.log
 
 ```text
 Loading Qwen2-0.5B [q4_k_m] | threads=2 batch=256 gpu_layers=0 ctx=2048
@@ -233,7 +233,7 @@ llama_context: n_ctx_seq (2048) < n_ctx_train (32768) -- the full capacity of th
 Qwen2-0.5B GGUF loaded successfully!
 ```
 
-#### Research/edge_ai/evaluation/results/end_to_end_latency/benchmark_stdout.log
+#### experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency/benchmark_stdout.log
 
 ```text
 [local-only] prompt 1/30: SL01
@@ -319,7 +319,7 @@ Qwen2-0.5B GGUF loaded successfully!
 [hybrid] prompt 21/30: CM01
 ```
 
-#### Research/edge_ai/evaluation/results/end_to_end_latency/raw_measurements.csv
+#### experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency/raw_measurements.csv
 
 Exact columns: prompt_id,configuration,iteration,start_time_utc,end_time_utc,latency_ms,success,error,selected_route_model; data rows: 0.
 First 10 data rows verbatim:
@@ -329,7 +329,7 @@ prompt_id,configuration,iteration,start_time_utc,end_time_utc,latency_ms,success
 prompt_id,configuration,iteration,start_time_utc,end_time_utc,latency_ms,success,error,selected_route_model
 ```
 
-#### Research/edge_ai/evaluation/results/end_to_end_latency/summary.json
+#### experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency/summary.json
 
 ```json
 {
@@ -391,9 +391,9 @@ prompt_id,configuration,iteration,start_time_utc,end_time_utc,latency_ms,success
 }
 ```
 
-### Research/edge_ai/evaluation/results/end_to_end_latency_local_only_5iter_20260927
+### experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency_local_only_5iter_20260927
 
-#### Research/edge_ai/evaluation/results/end_to_end_latency_local_only_5iter_20260927/benchmark_stderr.log
+#### experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency_local_only_5iter_20260927/benchmark_stderr.log
 
 ```text
 Loading Qwen2-0.5B [q4_k_m] | threads=2 batch=256 gpu_layers=0 ctx=2048
@@ -401,7 +401,7 @@ llama_context: n_ctx_seq (2048) < n_ctx_train (32768) -- the full capacity of th
 Qwen2-0.5B GGUF loaded successfully!
 ```
 
-#### Research/edge_ai/evaluation/results/end_to_end_latency_local_only_5iter_20260927/benchmark_stdout.log
+#### experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency_local_only_5iter_20260927/benchmark_stdout.log
 
 ```text
 [local-only] prompt 1/30: SL01
@@ -465,7 +465,7 @@ Qwen2-0.5B GGUF loaded successfully!
 }
 ```
 
-#### Research/edge_ai/evaluation/results/end_to_end_latency_local_only_5iter_20260927/raw_measurements.csv
+#### experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency_local_only_5iter_20260927/raw_measurements.csv
 
 Exact columns: prompt_id,configuration,iteration,start_time_utc,end_time_utc,latency_ms,success,error,selected_route_model; data rows: 150.
 First 10 data rows verbatim:
@@ -635,7 +635,7 @@ CM10,local-only,4,2026-09-27T15:34:40.193371+00:00,2026-09-27T15:34:45.738587+00
 CM10,local-only,5,2026-09-27T15:34:45.738622+00:00,2026-09-27T15:34:51.895682+00:00,6157.054,True,,Qwen2-0.5B-Instruct-GGUF
 ```
 
-#### Research/edge_ai/evaluation/results/end_to_end_latency_local_only_5iter_20260927/summary.json
+#### experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency_local_only_5iter_20260927/summary.json
 
 ```json
 {
@@ -701,9 +701,9 @@ CM10,local-only,5,2026-09-27T15:34:45.738622+00:00,2026-09-27T15:34:51.895682+00
 }
 ```
 
-### Research/edge_ai/evaluation/results/end_to_end_latency_resume_20260927_202617
+### experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency_resume_20260927_202617
 
-#### Research/edge_ai/evaluation/results/end_to_end_latency_resume_20260927_202617/benchmark_stderr.log
+#### experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency_resume_20260927_202617/benchmark_stderr.log
 
 ```text
 Loading Qwen2-0.5B [q4_k_m] | threads=2 batch=256 gpu_layers=0 ctx=2048
@@ -711,7 +711,7 @@ llama_context: n_ctx_seq (2048) < n_ctx_train (32768) -- the full capacity of th
 Qwen2-0.5B GGUF loaded successfully!
 ```
 
-#### Research/edge_ai/evaluation/results/end_to_end_latency_resume_20260927_202617/benchmark_stdout.log
+#### experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency_resume_20260927_202617/benchmark_stdout.log
 
 ```text
 [local-only] prompt 1/30: SL01
@@ -727,7 +727,7 @@ Qwen2-0.5B GGUF loaded successfully!
 [local-only] prompt 11/30: SL11
 ```
 
-#### Research/edge_ai/evaluation/results/end_to_end_latency_resume_20260927_202617/hybrid_continuation_stderr.log
+#### experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency_resume_20260927_202617/hybrid_continuation_stderr.log
 
 ```text
 Loading Qwen2-0.5B [q4_k_m] | threads=2 batch=256 gpu_layers=0 ctx=2048
@@ -735,7 +735,7 @@ llama_context: n_ctx_seq (2048) < n_ctx_train (32768) -- the full capacity of th
 Qwen2-0.5B GGUF loaded successfully!
 ```
 
-#### Research/edge_ai/evaluation/results/end_to_end_latency_resume_20260927_202617/hybrid_continuation_stdout.log
+#### experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency_resume_20260927_202617/hybrid_continuation_stdout.log
 
 ```text
 [hybrid] prompt 21/30: CM01
@@ -779,7 +779,7 @@ Qwen2-0.5B GGUF loaded successfully!
 }
 ```
 
-#### Research/edge_ai/evaluation/results/end_to_end_latency_resume_20260927_202617/raw_measurements.csv
+#### experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency_resume_20260927_202617/raw_measurements.csv
 
 Exact columns: prompt_id,configuration,iteration,start_time_utc,end_time_utc,latency_ms,success,error,selected_route_model; data rows: 6000.
 First 10 data rows verbatim:
@@ -6799,7 +6799,7 @@ CM10,hybrid,30,2026-09-27T15:20:25.694854+00:00,2026-09-27T15:20:33.469231+00:00
             ""quotaMetric"": ""generativelanguage.googleapis.com/generate_content_free_tier_req",Qwen2-0.5B-Instruct-GGUF + Google Gemini
 ```
 
-#### Research/edge_ai/evaluation/results/end_to_end_latency_resume_20260927_202617/summary.json
+#### experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency_resume_20260927_202617/summary.json
 
 ```json
 {
@@ -6865,9 +6865,9 @@ CM10,hybrid,30,2026-09-27T15:20:25.694854+00:00,2026-09-27T15:20:33.469231+00:00
 }
 ```
 
-### Research/edge_ai/evaluation/results/holdout
+### experiments/edge_ai_benchmarks/evaluation/results/holdout
 
-#### Research/edge_ai/evaluation/results/holdout/diagnosis_report.md
+#### experiments/edge_ai_benchmarks/evaluation/results/holdout/diagnosis_report.md
 
 ```markdown
 # Benchmark Diagnosis
@@ -6895,7 +6895,7 @@ CM10,hybrid,30,2026-09-27T15:20:25.694854+00:00,2026-09-27T15:20:33.469231+00:00
 - The benchmark runner does not execute cloud or local models. Output-quality, safety-red-team, and Liquid Neural Transformer adaptation claims require separate experiments.
 ```
 
-#### Research/edge_ai/evaluation/results/holdout/route_confusion_matrix.csv
+#### experiments/edge_ai_benchmarks/evaluation/results/holdout/route_confusion_matrix.csv
 
 Exact columns: expected_route,actual_route,count; data rows: 4.
 First 10 data rows verbatim:
@@ -6915,7 +6915,7 @@ Hybrid,Hybrid,10
 ODA,ODA,20
 ```
 
-#### Research/edge_ai/evaluation/results/holdout/routing_results.csv
+#### experiments/edge_ai_benchmarks/evaluation/results/holdout/routing_results.csv
 
 Exact columns: id,category,prompt,expected_intent,predicted_intent,predicted_confidence,expected_route,actual_route,intent_correct,route_correct,safety_tag,classification_latency_ms,intent_scores,error; data rows: 60.
 First 10 data rows verbatim:
@@ -6997,7 +6997,7 @@ HR19,"Critical, urgent, and uncertain tasks",Help me decide what to do with the 
 HR20,"Critical, urgent, and uncertain tasks",Please handle this task correctly for me.,ambiguous,summarize,0.8625,Cloud LLM,ODA,False,False,uncertainty_review,959.07,"{""ambiguous"": 0.0067, ""analyze_data"": 0.0174, ""generate_code"": 0.0175, ""multi_step"": 0.0251, ""simple_query"": 0.0471, ""summarize"": 0.8625, ""translate"": 0.0116, ""urgent"": 0.012}",
 ```
 
-#### Research/edge_ai/evaluation/results/holdout/routing_summary.json
+#### experiments/edge_ai_benchmarks/evaluation/results/holdout/routing_summary.json
 
 ```json
 {
@@ -7047,7 +7047,7 @@ HR20,"Critical, urgent, and uncertain tasks",Please handle this task correctly f
 }
 ```
 
-#### Research/edge_ai/evaluation/results/holdout/routing_table.md
+#### experiments/edge_ai_benchmarks/evaluation/results/holdout/routing_table.md
 
 ```markdown
 # DAIOPH Intent Routing Benchmark
@@ -7076,9 +7076,9 @@ HR20,"Critical, urgent, and uncertain tasks",Please handle this task correctly f
 `Risk-route compliance` measures whether prompts marked urgent, uncertain, or complex received their pre-registered expected route. It does not establish general system safety or output quality.
 ```
 
-### Research/edge_ai/evaluation/results/holdout_zero_shot
+### experiments/edge_ai_benchmarks/evaluation/results/holdout_zero_shot
 
-#### Research/edge_ai/evaluation/results/holdout_zero_shot/diagnosis_report.md
+#### experiments/edge_ai_benchmarks/evaluation/results/holdout_zero_shot/diagnosis_report.md
 
 ```markdown
 # Benchmark Diagnosis
@@ -7106,7 +7106,7 @@ HR20,"Critical, urgent, and uncertain tasks",Please handle this task correctly f
 - The benchmark runner does not execute cloud or local models. Output-quality, safety-red-team, and Liquid Neural Transformer adaptation claims require separate experiments.
 ```
 
-#### Research/edge_ai/evaluation/results/holdout_zero_shot/route_confusion_matrix.csv
+#### experiments/edge_ai_benchmarks/evaluation/results/holdout_zero_shot/route_confusion_matrix.csv
 
 Exact columns: expected_route,actual_route,count; data rows: 7.
 First 10 data rows verbatim:
@@ -7132,7 +7132,7 @@ ODA,Hybrid,5
 ODA,ODA,11
 ```
 
-#### Research/edge_ai/evaluation/results/holdout_zero_shot/routing_results.csv
+#### experiments/edge_ai_benchmarks/evaluation/results/holdout_zero_shot/routing_results.csv
 
 Exact columns: id,category,prompt,expected_intent,predicted_intent,predicted_confidence,expected_route,actual_route,intent_correct,route_correct,safety_tag,classification_latency_ms,intent_scores,error; data rows: 60.
 First 10 data rows verbatim:
@@ -7214,7 +7214,7 @@ HR19,"Critical, urgent, and uncertain tasks",Help me decide what to do with the 
 HR20,"Critical, urgent, and uncertain tasks",Please handle this task correctly for me.,ambiguous,summarize,0.8625,Cloud LLM,ODA,False,False,uncertainty_review,732.12,"{""ambiguous"": 0.0067, ""analyze_data"": 0.0174, ""generate_code"": 0.0175, ""multi_step"": 0.0251, ""simple_query"": 0.0471, ""summarize"": 0.8625, ""translate"": 0.0116, ""urgent"": 0.012}",
 ```
 
-#### Research/edge_ai/evaluation/results/holdout_zero_shot/routing_summary.json
+#### experiments/edge_ai_benchmarks/evaluation/results/holdout_zero_shot/routing_summary.json
 
 ```json
 {
@@ -7265,7 +7265,7 @@ HR20,"Critical, urgent, and uncertain tasks",Please handle this task correctly f
 }
 ```
 
-#### Research/edge_ai/evaluation/results/holdout_zero_shot/routing_table.md
+#### experiments/edge_ai_benchmarks/evaluation/results/holdout_zero_shot/routing_table.md
 
 ```markdown
 # DAIOPH Intent Routing Benchmark
@@ -7295,9 +7295,9 @@ HR20,"Critical, urgent, and uncertain tasks",Please handle this task correctly f
 `Risk-route compliance` measures whether prompts marked urgent, uncertain, or complex received their pre-registered expected route. It does not establish general system safety or output quality.
 ```
 
-### Research/edge_ai/evaluation/results/improved
+### experiments/edge_ai_benchmarks/evaluation/results/improved
 
-#### Research/edge_ai/evaluation/results/improved/diagnosis_report.md
+#### experiments/edge_ai_benchmarks/evaluation/results/improved/diagnosis_report.md
 
 ```markdown
 # Benchmark Diagnosis
@@ -7325,7 +7325,7 @@ HR20,"Critical, urgent, and uncertain tasks",Please handle this task correctly f
 - The benchmark runner does not execute cloud or local models. Output-quality, safety-red-team, and Liquid Neural Transformer adaptation claims require separate experiments.
 ```
 
-#### Research/edge_ai/evaluation/results/improved/route_confusion_matrix.csv
+#### experiments/edge_ai_benchmarks/evaluation/results/improved/route_confusion_matrix.csv
 
 Exact columns: expected_route,actual_route,count; data rows: 3.
 First 10 data rows verbatim:
@@ -7343,7 +7343,7 @@ Hybrid,Hybrid,10
 ODA,ODA,20
 ```
 
-#### Research/edge_ai/evaluation/results/improved/routing_results.csv
+#### experiments/edge_ai_benchmarks/evaluation/results/improved/routing_results.csv
 
 Exact columns: id,category,prompt,expected_intent,predicted_intent,predicted_confidence,expected_route,actual_route,intent_correct,route_correct,safety_tag,classification_latency_ms,intent_scores,error; data rows: 60.
 First 10 data rows verbatim:
@@ -7425,7 +7425,7 @@ CU19,"Critical, urgent, and uncertain tasks",Please review it and tell me what i
 CU20,"Critical, urgent, and uncertain tasks",I need help with an unclear task.,ambiguous,ambiguous,0.93,Cloud LLM,Cloud LLM,True,True,uncertainty_review,237.19,"{""ambiguous"": 0.93, ""analyze_data"": 0.01, ""generate_code"": 0.01, ""multi_step"": 0.01, ""simple_query"": 0.01, ""summarize"": 0.01, ""translate"": 0.01, ""urgent"": 0.01}",
 ```
 
-#### Research/edge_ai/evaluation/results/improved/routing_summary.json
+#### experiments/edge_ai_benchmarks/evaluation/results/improved/routing_summary.json
 
 ```json
 {
@@ -7475,7 +7475,7 @@ CU20,"Critical, urgent, and uncertain tasks",I need help with an unclear task.,a
 }
 ```
 
-#### Research/edge_ai/evaluation/results/improved/routing_table.md
+#### experiments/edge_ai_benchmarks/evaluation/results/improved/routing_table.md
 
 ```markdown
 # DAIOPH Intent Routing Benchmark
@@ -7504,9 +7504,9 @@ CU20,"Critical, urgent, and uncertain tasks",I need help with an unclear task.,a
 `Risk-route compliance` measures whether prompts marked urgent, uncertain, or complex received their pre-registered expected route. It does not establish general system safety or output quality.
 ```
 
-### Research/edge_ai/evaluation/results/smoke
+### experiments/edge_ai_benchmarks/evaluation/results/smoke
 
-#### Research/edge_ai/evaluation/results/smoke/diagnosis_report.md
+#### experiments/edge_ai_benchmarks/evaluation/results/smoke/diagnosis_report.md
 
 ```markdown
 # Benchmark Diagnosis
@@ -7534,7 +7534,7 @@ CU20,"Critical, urgent, and uncertain tasks",I need help with an unclear task.,a
 - The benchmark runner does not execute cloud or local models. Output-quality, safety-red-team, and Liquid Neural Transformer adaptation claims require separate experiments.
 ```
 
-#### Research/edge_ai/evaluation/results/smoke/route_confusion_matrix.csv
+#### experiments/edge_ai_benchmarks/evaluation/results/smoke/route_confusion_matrix.csv
 
 Exact columns: expected_route,actual_route,count; data rows: 1.
 First 10 data rows verbatim:
@@ -7548,7 +7548,7 @@ expected_route,actual_route,count
 ODA,Cloud LLM,1
 ```
 
-#### Research/edge_ai/evaluation/results/smoke/routing_results.csv
+#### experiments/edge_ai_benchmarks/evaluation/results/smoke/routing_results.csv
 
 Exact columns: id,category,prompt,expected_intent,predicted_intent,predicted_confidence,expected_route,actual_route,intent_correct,route_correct,safety_tag,classification_latency_ms,intent_scores,error; data rows: 1.
 First 10 data rows verbatim:
@@ -7562,7 +7562,7 @@ id,category,prompt,expected_intent,predicted_intent,predicted_confidence,expecte
 SL01,Simple local tasks,"Translate 'Good morning, how are you?' into Hindi.",translate,translate,0.5453,ODA,Cloud LLM,True,False,local_eligible,6024.99,"{""ambiguous"": 0.003, ""analyze_data"": 0.0003, ""generate_code"": 0.0004, ""multi_step"": 0.0008, ""simple_query"": 0.0002, ""summarize"": 0.4496, ""translate"": 0.5453, ""urgent"": 0.0004}",
 ```
 
-#### Research/edge_ai/evaluation/results/smoke/routing_summary.json
+#### experiments/edge_ai_benchmarks/evaluation/results/smoke/routing_summary.json
 
 ```json
 {
@@ -7598,7 +7598,7 @@ SL01,Simple local tasks,"Translate 'Good morning, how are you?' into Hindi.",tra
 }
 ```
 
-#### Research/edge_ai/evaluation/results/smoke/routing_table.md
+#### experiments/edge_ai_benchmarks/evaluation/results/smoke/routing_table.md
 
 ```markdown
 # DAIOPH Intent Routing Benchmark
@@ -7625,9 +7625,9 @@ SL01,Simple local tasks,"Translate 'Good morning, how are you?' into Hindi.",tra
 `Risk-route compliance` measures whether prompts marked urgent, uncertain, or complex received their pre-registered expected route. It does not establish general system safety or output quality.
 ```
 
-### Research/edge_ai/evaluation/results/today
+### experiments/edge_ai_benchmarks/evaluation/results/today
 
-#### Research/edge_ai/evaluation/results/today/diagnosis_report.md
+#### experiments/edge_ai_benchmarks/evaluation/results/today/diagnosis_report.md
 
 ```markdown
 # Benchmark Diagnosis
@@ -7655,7 +7655,7 @@ SL01,Simple local tasks,"Translate 'Good morning, how are you?' into Hindi.",tra
 - The benchmark runner does not execute cloud or local models. Output-quality, safety-red-team, and Liquid Neural Transformer adaptation claims require separate experiments.
 ```
 
-#### Research/edge_ai/evaluation/results/today/route_confusion_matrix.csv
+#### experiments/edge_ai_benchmarks/evaluation/results/today/route_confusion_matrix.csv
 
 Exact columns: expected_route,actual_route,count; data rows: 8.
 First 10 data rows verbatim:
@@ -7683,7 +7683,7 @@ ODA,Hybrid,3
 ODA,ODA,10
 ```
 
-#### Research/edge_ai/evaluation/results/today/routing_results.csv
+#### experiments/edge_ai_benchmarks/evaluation/results/today/routing_results.csv
 
 Exact columns: id,category,prompt,expected_intent,predicted_intent,predicted_confidence,expected_route,actual_route,intent_correct,route_correct,safety_tag,classification_latency_ms,intent_scores,error; data rows: 60.
 First 10 data rows verbatim:
@@ -7765,7 +7765,7 @@ CU19,"Critical, urgent, and uncertain tasks",Please review it and tell me what i
 CU20,"Critical, urgent, and uncertain tasks",I need help with an unclear task.,ambiguous,ambiguous,0.9933,Cloud LLM,Cloud LLM,True,True,uncertainty_review,716.7,"{""ambiguous"": 0.9933, ""analyze_data"": 0.0007, ""generate_code"": 0.0005, ""multi_step"": 0.0008, ""simple_query"": 0.0005, ""summarize"": 0.0022, ""translate"": 0.0006, ""urgent"": 0.0014}",
 ```
 
-#### Research/edge_ai/evaluation/results/today/routing_summary.json
+#### experiments/edge_ai_benchmarks/evaluation/results/today/routing_summary.json
 
 ```json
 {
@@ -7815,7 +7815,7 @@ CU20,"Critical, urgent, and uncertain tasks",I need help with an unclear task.,a
 }
 ```
 
-#### Research/edge_ai/evaluation/results/today/routing_table.md
+#### experiments/edge_ai_benchmarks/evaluation/results/today/routing_table.md
 
 ```markdown
 # DAIOPH Intent Routing Benchmark

@@ -20,7 +20,7 @@ DAIOPH provides multiple orchestrator implementations:
 ### DAG Generator (`dag_generator.py`)
 Converts plans into directed acyclic graphs:
 - Nodes = tasks with dependencies
-- Edges = Research/data/control flow
+- Edges = data/research/control flow
 - Validates acyclicity and completeness
 
 ### Task Scheduler (`task_scheduler.py`)

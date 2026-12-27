@@ -17,9 +17,9 @@ You are a careful IEEE conference paper editor and research-evidence auditor. Yo
 2. Current candidate manuscript: `NQCOMP2027_PROPOSED_FINAL_PAPER.docx` and `NQCOMP2027_PROPOSED_MANUSCRIPT.docx`.
 3. Existing response drafts: `DAIOPH_NQComp2027_Reply_to_Reviewers_Final.docx` and `NQCOMP2027_PROPOSED_REPLY_TO_REVIEWERS.docx`.
 4. Evidence audit: `EXPERIMENT_AUDIT_FULL.md`.
-5. Primary routing evidence: `Research/edge_ai/evaluation/results/holdout/routing_summary.json`, `routing_results.csv`, `route_confusion_matrix.csv`, `routing_table.md`; source prompts in `Research/edge_ai/evaluation/datasets/intent_routing_holdout_60.jsonl`; runner `Research/edge_ai/evaluation/run_intent_routing_benchmark.py`.
-6. Verified local-only latency evidence: `Research/edge_ai/evaluation/results/end_to_end_latency_local_only_5iter_20260927/summary.json` and `raw_measurements.csv`.
-7. Failed hybrid/quota run: `Research/edge_ai/evaluation/results/end_to_end_latency_resume_20260927_202617/summary.json`, `raw_measurements.csv`, and its benchmark logs.
+5. Primary routing evidence: `experiments/edge_ai_benchmarks/evaluation/results/holdout/routing_summary.json`, `routing_results.csv`, `route_confusion_matrix.csv`, `routing_table.md`; source prompts in `experiments/edge_ai_benchmarks/evaluation/datasets/intent_routing_holdout_60.jsonl`; runner `experiments/edge_ai_benchmarks/evaluation/run_intent_routing_benchmark.py`.
+6. Verified local-only latency evidence: `experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency_local_only_5iter_20260927/summary.json` and `raw_measurements.csv`.
+7. Failed hybrid/quota run: `experiments/edge_ai_benchmarks/evaluation/results/end_to_end_latency_resume_20260927_202617/summary.json`, `raw_measurements.csv`, and its benchmark logs.
 8. Class-incremental evidence: `Research/experiments/liquid_streaming/outputs/runs/20261027-025335/` and `Research/experiments/liquid_streaming/outputs/aggregated/20261027-025335_*`.
 
 Inspect the actual files rather than relying on this prompt's evidence notes alone. Treat the manuscript as a claim source, not independent proof. Resolve differing versions by identifying which data file directly supports a claim. Never use a number simply because it appears in an old manuscript or pasted note.
